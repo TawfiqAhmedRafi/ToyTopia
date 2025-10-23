@@ -3,6 +3,7 @@ import HomeLayout from "../Layouts/HomeLayout";
 import Home from "../Page/Home";
 import CategoryToys from "../Page/CategoryToys";
 import Loading from "../Page/Loading";
+import ToyDetails from "../Page/ToyDetails";
 
 const router = createBrowserRouter([
   {
@@ -21,5 +22,14 @@ const router = createBrowserRouter([
         }
     ]
   },
+  {
+    path: "/toy-details/:id",
+    element : <ToyDetails></ToyDetails>,
+    loader : ()=>fetch("/toys.json"),
+     hydrateFallbackElement : <Loading></Loading>
+
+  }
+
+  
 ]);
 export default router

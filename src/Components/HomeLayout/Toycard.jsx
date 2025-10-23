@@ -1,9 +1,10 @@
 import React from "react";
 import { FaStar, FaCartPlus } from "react-icons/fa";
+import { Link } from "react-router";
 
 const ToyCard = ({ toys }) => {
   const {
-    
+    toyId,
     toyName,
     sellerName,
     sellerEmail,
@@ -14,11 +15,11 @@ const ToyCard = ({ toys }) => {
     pictureURL,
   } = toys;
   return (
-    <div className="card bg-base-100 shadow-md hover:shadow-lg transition-shadow rounded-xl overflow-hidden">
+    <div className=" card bg-base-100 shadow-md hover:shadow-lg transition-shadow rounded-xl overflow-hidden">
       {/* Seller Info */}
-      <div className="flex justify-between items-center px-5 py-3 bg-base-300">
+      <div className="flex justify-between items-center px-5 py-3 bg-base-200">
         <div className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-full border bg-gray-200 flex items-center justify-center text-sm font-semibold text-gray-600">
+          <div className="w-10 h-10 rounded-full border bg-secondary flex items-center justify-center text-sm text-white font-semibold ">
             {sellerName[0]}
           </div>
           <div>
@@ -26,8 +27,8 @@ const ToyCard = ({ toys }) => {
             <p className="text-xs text-accent">{sellerEmail}</p>
           </div>
         </div>
-        <div className="flex gap-5 text-gray-600">
-          <FaCartPlus />
+        <div className="flex gap-5 text-gray-600 ">
+          <FaCartPlus className="text-accent" />
         </div>
       </div>
 
@@ -47,7 +48,19 @@ const ToyCard = ({ toys }) => {
 
       {/* Card Body */}
       <div className="card-body">
-        <p className="text-sm text-gray-700 line-clamp-4">{description}</p>
+        <div>
+            <p className="text-sm text-gray-500 line-clamp-2">
+          {description}
+          
+        </p>
+        <Link
+            to={`/toy-details/${toyId}`}
+            className="text-orange-400 font-semibold hover:underline hover:font-bold"
+          >
+            View More
+          </Link>
+        </div>
+        
         <p className="text-sm mt-2 font-semibold">
           Price: <span className="text-orange-400">${price}</span>
         </p>
@@ -63,7 +76,7 @@ const ToyCard = ({ toys }) => {
             </span>
           </div>
 
-          <div className="flex items-center gap-2 text-accent text-sm">
+          <div className="flex items-center gap-2 text-secondary text-sm">
             Available: {availableQuantity}
           </div>
         </div>

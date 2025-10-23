@@ -9,32 +9,26 @@
   name: "light";
   default: true;
  /* Main brand colors */
-  --color-primary: #FFB703;     /* Sunny Yellow - headings, logo, main accents */
-  --color-secondary: #219EBC;   /* Sky Blue - subheadings, links, secondary buttons */
-  --color-accent: #FB8500;      /* Playful Orange - CTA buttons, ratings, hover highlights */
+  --color-primary: #FFB703;     
+  --color-secondary: #219EBC;   
+  --color-accent: #FB8500;      
 
   /* Background colors */
-  --color-cream: #FFF8E7;    /* Soft Cream - main page background */
-  --color-base-200: #f3f3f3;    /* Slightly darker for panels or sections */
-  --color-base-300: #E7E7E7;    /* Cards, modals, secondary panels */
+  --color-cream: #FFF8E7;    
+  --color-base-200: #f3f3f3;   
+  --color-base-300: #E7E7E7;  
 
   /* Text / neutral */
-  --color-neutral: #333333;     /* Dark gray - main body text */
-  --color-accent-content: #FFFFFF; /* For text on accent colored buttons */
+  --color-neutral: #333333;    
+  --color-accent-content: #FFFFFF; 
 
   /* Optional playful accent for badges, info, etc. */
-  --color-info: #9AE3D4;        /* Light Mint - hover, highlights */
-  --color-warning: #FB8500;     /* Orange - alerts or warnings */
-  --color-error: #D72050;       /* Coral Red - badges like 'New' or 'Error' */
-  --color-success: #219EBC;     /* Blue / positive messages */
+  --color-info: #9AE3D4;      
+  --color-warning: #FB8500;     
+  --color-error: #D72050;       
+  --color-success: #219EBC;     
 }
 
-/* h1, h2, h3, .logo, .btn {
-  font-family: 'Fredoka ', sans-serif;
-}
-body, p, li {
-  font-family: 'Poppins', sans-serif;
-} */
 
 
 @layer base {
