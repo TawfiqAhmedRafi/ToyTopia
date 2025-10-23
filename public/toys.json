@@ -9,7 +9,8 @@
     "availableQuantity": 75,
     "description": "A timeless set of colorful Lego bricks that encourages creativity and problem-solving. Kids can build anything they imagine, from houses to vehicles.",
     "pictureURL": "https://i.ibb.co.com/Kc9R296D/LEGO-Parts-3001-10pcs-2x4-Choose-Color-Bricks-e-Bay.jpg",
-    "subCategory": "Building Blocks"
+    "subCategory": "Building Blocks",
+    "category_id": 1
   },
   {
     "toyId": 2,
@@ -21,7 +22,8 @@
     "availableQuantity": 120,
     "description": "Large, colorful blocks perfect for toddlers. Promotes motor skills and imaginative play.",
     "pictureURL": "https://i.ibb.co.com/JW8gSQFf/6139479f5795f71cfa048aeb591e6bd3.png",
-    "subCategory": "Building Blocks"
+    "subCategory": "Building Blocks",
+    "category_id": 1
   },
   {
     "toyId": 3,
@@ -33,7 +35,8 @@
     "availableQuantity": 200,
     "description": "A fun Play-Doh set with multiple colors. Encourages creativity and fine motor skills in children.",
     "pictureURL": "https://i.ibb.co.com/Hf5GM0hB/Play-Doh-Little-Chef-Starter-Set.jpg",
-    "subCategory": "Arts & Crafts"
+    "subCategory": "Arts & Crafts",
+    "category_id": 2
   },
   {
     "toyId": 4,
@@ -45,7 +48,8 @@
     "availableQuantity": 90,
     "description": "Exciting Hot Wheels track set for endless racing fun. Perfect for young car enthusiasts.",
     "pictureURL": "https://i.ibb.co.com/gZcCyNJw/a7ee404b-388e-4c69-84f7-8a093be90ec4.jpg",
-    "subCategory": "Vehicles"
+    "subCategory": "Vehicles",
+    "category_id": 3
   },
   {
     "toyId": 5,
@@ -57,7 +61,8 @@
     "availableQuantity": 45,
     "description": "A luxurious Barbie Dreamhouse with multiple rooms and accessories for hours of imaginative play.",
     "pictureURL": "https://i.ibb.co.com/nsKg598h/Barbie-Dreamhouse-Adventures-Series.jpg",
-    "subCategory": "Dolls"
+    "subCategory": "Dolls",
+    "category_id": 10
   },
   {
     "toyId": 6,
@@ -69,7 +74,8 @@
     "availableQuantity": 80,
     "description": "Interactive baby gym with hanging toys and lights to stimulate development and play.",
     "pictureURL": "https://i.ibb.co.com/XxKTstFV/Fisher-Price-Deluxe-Kick-n-Play-Piano-Gym.jpg",
-    "subCategory": "Infant Toys"
+    "subCategory": "Infant Toys",
+    "category_id": 5
   },
   {
     "toyId": 7,
@@ -81,7 +87,8 @@
     "availableQuantity": 60,
     "description": "Shoot and play with the Nerf Elite Blaster. Safe foam darts and fun action for kids aged 6+.",
     "pictureURL": "https://i.ibb.co.com/35GtgC6n/Nerf-Elite-2-0-Commander-RD-6-Dart-Blaster-36.jpg",
-    "subCategory": "Outdoor Toys"
+    "subCategory": "Outdoor Toys",
+    "category_id": 6
   },
   {
     "toyId": 8,
@@ -93,7 +100,8 @@
     "availableQuantity": 50,
     "description": "Remote-controlled stunt car that can flip, spin, and race over obstacles. Hours of fun for kids and teens.",
     "pictureURL": "https://i.ibb.co.com/LdjP3gkb/JOYBUY-4-WD-Gesture-Sensing-RC-Stunt-Car-360-Remote-Twist-Off-Road-Toy-Green.jpg",
-    "subCategory": "Vehicles"
+    "subCategory": "Vehicles",
+    "category_id": 3
   },
   {
     "toyId": 9,
@@ -105,7 +113,8 @@
     "availableQuantity": 300,
     "description": "Set of 64 vibrant crayons for endless coloring and creativity.",
     "pictureURL": "https://i.ibb.co.com/jv9Z3PLv/Crayola-Crayons-Set-of-96.jpg",
-    "subCategory": "Arts & Crafts"
+    "subCategory": "Arts & Crafts",
+    "category_id": 2
   },
   {
     "toyId": 10,
@@ -117,7 +126,8 @@
     "availableQuantity": 110,
     "description": "Classic Monopoly board game for family fun and strategy learning.",
     "pictureURL": "https://i.ibb.co.com/LXZ1qWvW/Monopoly-Knockout-Board-Game-for-2-8-Players-Ages-8-Family-Party-Game-BNIB-195166251936-e-Bay.jpg",
-    "subCategory": "Board Games"
+    "subCategory": "Board Games",
+    "category_id": 9
   },
   {
     "toyId": 11,
@@ -129,7 +139,8 @@
     "availableQuantity": 35,
     "description": "Advanced LEGO Technic set for building a fully functional car model with gears and steering.",
     "pictureURL": "https://i.ibb.co.com/QvHdPDZr/LEGO-Technic-Ferrari-FXX-K-Set-Model-Car-Kit-STEM-Building-Toy-42212.jpg",
-    "subCategory": "Building Blocks"
+    "subCategory": "Building Blocks",
+    "category_id": 1
   },
   {
     "toyId": 12,
@@ -141,7 +152,8 @@
     "availableQuantity": 95,
     "description": "Transformers action figure that converts between robot and vehicle mode.",
     "pictureURL": "https://i.ibb.co.com/k6v5Wqqb/AULDEY-AAE-Transformers-Blind-Box-Movable-Figure-Detailed-Paint-Kids-Toy-Nostalgia-Accessory.jpg",
-    "subCategory": "Action Figures"
+    "subCategory": "Action Figures",
+    "category_id": 7
   },
   {
     "toyId": 13,
@@ -153,7 +165,8 @@
     "availableQuantity": 150,
     "description": "High-quality wooden puzzles that improve problem-solving skills and hand-eye coordination.",
     "pictureURL": "https://i.ibb.co.com/kg396tVr/Melissa-And-Doug-Wooden-Farm-Play-Set-And-Separate-Puzzle.jpg",
-    "subCategory": "Puzzles"
+    "subCategory": "Puzzles",
+    "category_id": 8
   },
   {
     "toyId": 14,
@@ -165,7 +178,8 @@
     "availableQuantity": 100,
     "description": "Interactive musical toys that stimulate hearing, rhythm, and play for infants.",
     "pictureURL": "https://i.ibb.co.com/XfyLFtJX/Fisher-Price-Music-Bundle.jpg",
-    "subCategory": "Infant Toys"
+    "subCategory": "Infant Toys",
+    "category_id": 5
   },
   {
     "toyId": 15,
@@ -177,7 +191,8 @@
     "availableQuantity": 140,
     "description": "Exciting Hot Wheels monster truck for stunts and imaginative play.",
     "pictureURL": "https://i.ibb.co.com/ns6t12dg/Hot-Wheels-Monster-Trucks-Big-Rigs-each.jpg",
-    "subCategory": "Vehicles"
+    "subCategory": "Vehicles",
+    "category_id": 3
   },
   {
     "toyId": 16,
@@ -189,7 +204,8 @@
     "availableQuantity": 130,
     "description": "Collectible LOL Surprise dolls with multiple accessories inside a surprise ball.",
     "pictureURL": "https://i.ibb.co.com/DHtwK7Np/LOL-Surprise-Dolls.jpg",
-    "subCategory": "Dolls"
+    "subCategory": "Dolls",
+    "category_id": 9
   },
   {
     "toyId": 17,
@@ -201,7 +217,8 @@
     "availableQuantity": 70,
     "description": "Interactive tablet for kids with educational games, music, and learning activities.",
     "pictureURL": "https://i.ibb.co.com/bMq2wTsN/VTech-Tiny-Tech-Tablet.jpg",
-    "subCategory": "Educational Toys"
+    "subCategory": "Educational Toys",
+    "category_id": 10
   },
   {
     "toyId": 18,
@@ -213,7 +230,8 @@
     "availableQuantity": 250,
     "description": "The classic metal slinky toy for endless walking down stairs fun.",
     "pictureURL": "https://i.ibb.co.com/B2gkD3LV/3a03c5b2-6a95-45b6-9204-6e0c5095efd6.jpg",
-    "subCategory": "Classic Toys"
+    "subCategory": "Classic Toys",
+    "category_id": 11
   },
   {
     "toyId": 19,
@@ -225,7 +243,8 @@
     "availableQuantity": 40,
     "description": "Playmobil pirate ship with figures, cannons, and treasure for adventurous play.",
     "pictureURL": "https://i.ibb.co.com/fYhBqQzX/Playmobil-Red-Serpent-Pirate-Ship-Playset-5618.jpg",
-    "subCategory": "Action Figures"
+    "subCategory": "Action Figures",
+    "category_id": 7
   },
   {
     "toyId": 20,
@@ -237,7 +256,8 @@
     "availableQuantity": 55,
     "description": "LEGO Friends set for building Heartlake City and enjoying creative adventures with friends.",
     "pictureURL": "https://i.ibb.co.com/9JVcnbT/LEGO-Friends-Heartlake-City-Airport-and-Airplane-Building-Kit.jpg",
-    "subCategory": "Building Blocks"
+    "subCategory": "Building Blocks",
+    "category_id": 1
   },
   {
     "toyId": 21,
@@ -249,7 +269,8 @@
     "availableQuantity": 65,
     "description": "Barbie's stylish convertible car for fun adventures around town.",
     "pictureURL": "https://i.ibb.co.com/qMp0K4h4/Barbie-Gift-Set-with-Convertible-Car-Pool-Barbie-Doll-and-Ken-Doll-in-Swimwear.jpg",
-    "subCategory": "Dolls"
+    "subCategory": "Dolls",
+    "category_id": 4
   },
   {
     "toyId": 22,
@@ -261,7 +282,8 @@
     "availableQuantity": 90,
     "description": "Interactive toy that helps toddlers learn letters, numbers, and sounds.",
     "pictureURL": "https://i.ibb.co.com/Z11JnHvR/Leap-Frog-Letter-Factory-Apple-TV.jpg",
-    "subCategory": "Educational Toys"
+    "subCategory": "Educational Toys",
+    "category_id": 10
   },
   {
     "toyId": 23,
@@ -273,7 +295,8 @@
     "availableQuantity": 110,
     "description": "Little People playset with figures and vehicles for imaginative play.",
     "pictureURL": "https://i.ibb.co.com/jX5SW1h/Fisher-Price-Fisher-Price-Little-People-Big-ABC-Animal-Train.jpg",
-    "subCategory": "Infant Toys"
+    "subCategory": "Infant Toys",
+    "category_id": 9
   },
   {
     "toyId": 24,
@@ -285,7 +308,8 @@
     "availableQuantity": 80,
     "description": "Challenging 1000-piece puzzle to stimulate the mind and enhance problem-solving skills.",
     "pictureURL": "https://i.ibb.co.com/TBCZtwp1/Ravenburger-Games-Ravensburger-Library-1000-Piece-Puzzle-Buy-1-Get-1-Half-Price-Color-Brown-Cream-Si.jpg",
-    "subCategory": "Puzzles"
+    "subCategory": "Puzzles",
+    "category_id": 8
   },
   {
     "toyId": 25,
@@ -297,7 +321,8 @@
     "availableQuantity": 50,
     "description": "High-powered NERF Rival blaster for competitive play and outdoor fun.",
     "pictureURL": "https://i.ibb.co.com/VcWDcZSJ/Nerf-Rival-Vision-XXII-800-Blaster-Most-Accurate-Rival-System-Adjustable-Sight-Integrated-Magazine-8.jpg",
-    "subCategory": "Outdoor Toys"
+    "subCategory": "Outdoor Toys",
+    "category_id": 6
   },
   {
     "toyId": 26,
@@ -309,7 +334,8 @@
     "availableQuantity": 60,
     "description": "Classic Thomas & Friends train set with tracks and engines for fun railway adventures.",
     "pictureURL": "https://i.ibb.co.com/0yCH0kfS/Massive-Wooden-Train-Lot-Thomas-Friends-Melissa-Doug-Brio-Track-160-Pc.jpg",
-    "subCategory": "Vehicles"
+    "subCategory": "Vehicles",
+    "category_id": 3
   },
   {
     "toyId": 27,
@@ -321,7 +347,8 @@
     "availableQuantity": 40,
     "description": "Magnetic tiles that allow kids to build 3D structures and explore STEM concepts.",
     "pictureURL": "https://i.ibb.co.com/XfZTQptL/171466a4-bb91-4602-8e9f-22e082fbf74d.jpg",
-    "subCategory": "Building Blocks"
+    "subCategory": "Building Blocks",
+    "category_id": 1
   },
   {
     "toyId": 28,
@@ -333,7 +360,8 @@
     "availableQuantity": 70,
     "description": "Design and race your own Hot Wheels tracks with loops and jumps.",
     "pictureURL": "https://i.ibb.co.com/R4Gxk19G/Pista-Hot-Wheels-Track-Builder-Ataque-Do-Tubar-o-Shopee-Brasil-1.jpg",
-    "subCategory": "Vehicles"
+    "subCategory": "Vehicles",
+    "category_id": 3
   },
   {
     "toyId": 29,
@@ -345,7 +373,8 @@
     "availableQuantity": 35,
     "description": "Disney Princess castle with figurines for magical imaginative play.",
     "pictureURL": "https://i.ibb.co.com/GvM0Pfwy/41055-Cinderella-s-Romantic-Castle.jpg",
-    "subCategory": "Dolls"
+    "subCategory": "Dolls",
+    "category_id": 4
   },
   {
     "toyId": 30,
@@ -357,6 +386,479 @@
     "availableQuantity": 40,
     "description": "Interactive learning system for kids combining physical play pieces with digital gameplay.",
     "pictureURL": "https://i.ibb.co.com/NngDDvtL/Osmo-Toys-Osmo-Little-Genius-Starter-Kit-For-Fire-Tablet-Early-Math-Adventure-New-Color-White-Size-O.jpg",
-    "subCategory": "Educational Toys"
+    "subCategory": "Educational Toys",
+    "category_id": 10
+  },
+  {
+    "toyId": 31,
+    "toyName": "Bricks Builder Set",
+    "sellerName": "FunZone Toys",
+    "sellerEmail": "info@funzonetoys.com",
+    "price": 39.99,
+    "rating": 4.5,
+    "availableQuantity": 80,
+    "description": "A colorful set of bricks to enhance creativity and problem-solving skills.",
+    "pictureURL": "https://i.ibb.co.com/Hf5GM0hB/Play-Doh-Little-Chef-Starter-Set.jpg",
+    "subCategory": "Building Blocks",
+    "category_id": 1
+  },
+  {
+    "toyId": 32,
+    "toyName": "Coloring Fun Pack",
+    "sellerName": "FunZone Toys",
+    "sellerEmail": "info@funzonetoys.com",
+    "price": 14.99,
+    "rating": 4.5,
+    "availableQuantity": 120,
+    "description": "Includes markers, paints, and crayons for creative fun.",
+    "pictureURL": "https://i.ibb.co.com/jv9Z3PLv/Crayola-Crayons-Set-of-96.jpg",
+    "subCategory": "Arts & Crafts",
+    "category_id": 2
+  },
+  {
+    "toyId": 33,
+    "toyName": "Art & Craft Deluxe Set",
+    "sellerName": "Creative Kids Store",
+    "sellerEmail": "support@creativekids.com",
+    "price": 24.99,
+    "rating": 4.7,
+    "availableQuantity": 80,
+    "description": "Complete set for painting, crafting, and drawing projects.",
+    "pictureURL": "https://i.ibb.co.com/XfyLFtJX/Fisher-Price-Music-Bundle.jpg",
+    "subCategory": "Arts & Crafts",
+    "category_id": 2
+  },
+  {
+    "toyId": 34,
+    "toyName": "Kids Craft Starter Kit",
+    "sellerName": "BabyWorld",
+    "sellerEmail": "sales@babyworld.com",
+    "price": 19.99,
+    "rating": 4.6,
+    "availableQuantity": 100,
+    "description": "A variety of craft materials for kids to explore their creativity.",
+    "pictureURL": "https://i.ibb.co.com/jv9Z3PLv/Crayola-Crayons-Set-of-96.jpg",
+    "subCategory": "Arts & Crafts",
+    "category_id": 2
+  },
+  {
+    "toyId": 35,
+    "toyName": "Creative Clay Set",
+    "sellerName": "FunZone Toys",
+    "sellerEmail": "info@funzonetoys.com",
+    "price": 29.99,
+    "rating": 4.8,
+    "availableQuantity": 60,
+    "description": "Clay modeling set for fun and learning.",
+    "pictureURL": "https://i.ibb.co.com/Hf5GM0hB/Play-Doh-Little-Chef-Starter-Set.jpg",
+    "subCategory": "Arts & Crafts",
+    "category_id": 2
+  },
+  {
+    "toyId": 36,
+    "toyName": "Racing Car Set",
+    "sellerName": "FunZone Toys",
+    "sellerEmail": "info@funzonetoys.com",
+    "price": 49.99,
+    "rating": 4.6,
+    "availableQuantity": 80,
+    "description": "Set of miniature racing cars with tracks.",
+    "pictureURL": "https://i.ibb.co.com/gZcCyNJw/a7ee404b-388e-4c69-84f7-8a093be90ec4.jpg",
+    "subCategory": "Vehicles",
+    "category_id": 3
+  },
+
+  {
+    "toyId": 37,
+    "toyName": "Barbie Fashion Pack",
+    "sellerName": "FunZone Toys",
+    "sellerEmail": "info@funzonetoys.com",
+    "price": 29.99,
+    "rating": 4.6,
+    "availableQuantity": 100,
+    "description": "Barbie dolls with various outfits and accessories.",
+    "pictureURL": "https://i.ibb.co.com/nsKg598h/Barbie-Dreamhouse-Adventures-Series.jpg",
+    "subCategory": "Dolls",
+    "category_id": 4
+  },
+  {
+    "toyId": 38,
+    "toyName": "Barbie Adventure Doll",
+    "sellerName": "Toys R Us Local",
+    "sellerEmail": "contact@toysruslocal.com",
+    "price": 39.99,
+    "rating": 4.7,
+    "availableQuantity": 80,
+    "description": "Adventure-themed Barbie doll with accessories for imaginative play.",
+    "pictureURL": "https://i.ibb.co.com/DHtwK7Np/LOL-Surprise-Dolls.jpg",
+    "subCategory": "Dolls",
+    "category_id": 4
+  },
+  {
+    "toyId": 39,
+    "toyName": "LOL Surprise Doll Pack",
+    "sellerName": "FunZone Toys",
+    "sellerEmail": "info@funzonetoys.com",
+    "price": 19.99,
+    "rating": 4.5,
+    "availableQuantity": 120,
+    "description": "Collectible LOL dolls with surprise accessories.",
+    "pictureURL": "https://i.ibb.co.com/DHtwK7Np/LOL-Surprise-Dolls.jpg",
+    "subCategory": "Dolls",
+    "category_id": 4
+  },
+  {
+    "toyId": 40,
+    "toyName": "Disney Princess Doll",
+    "sellerName": "Toys R Us Local",
+    "sellerEmail": "contact@toysruslocal.com",
+    "price": 49.99,
+    "rating": 4.8,
+    "availableQuantity": 60,
+    "description": "Disney princess dolls with beautiful outfits and accessories.",
+    "pictureURL": "https://i.ibb.co.com/GvM0Pfwy/41055-Cinderella-s-Romantic-Castle.jpg",
+    "subCategory": "Dolls",
+    "category_id": 11
+  },
+  {
+    "toyId": 41,
+    "toyName": "Barbie Convertible Car",
+    "sellerName": "Toys R Us Local",
+    "sellerEmail": "contact@toysruslocal.com",
+    "price": 49.99,
+    "rating": 4.6,
+    "availableQuantity": 65,
+    "description": "Barbie's stylish convertible car for fun adventures around town.",
+    "pictureURL": "https://i.ibb.co.com/qMp0K4h4/Barbie-Gift-Set-with-Convertible-Car-Pool-Barbie-Doll-and-Ken-Doll-in-Swimwear.jpg",
+    "subCategory": "Dolls",
+    "category_id": 11
+  },
+  {
+    "toyId": 42,
+    "toyName": "Princess Doll Set",
+    "sellerName": "FunZone Toys",
+    "sellerEmail": "info@funzonetoys.com",
+    "price": 34.99,
+    "rating": 4.5,
+    "availableQuantity": 80,
+    "description": "Set of dolls for imaginative storytelling and roleplay.",
+    "pictureURL": "https://i.ibb.co.com/nsKg598h/Barbie-Dreamhouse-Adventures-Series.jpg",
+    "subCategory": "Dolls",
+    "category_id": 4
+  },
+
+  {
+    "toyId": 43,
+    "toyName": "Fisher-Price Baby Activity Gym",
+    "sellerName": "BabyWorld",
+    "sellerEmail": "sales@babyworld.com",
+    "price": 39.99,
+    "rating": 4.7,
+    "availableQuantity": 80,
+    "description": "Interactive baby gym with hanging toys and lights to stimulate development and play.",
+    "pictureURL": "https://i.ibb.co.com/XxKTstFV/Fisher-Price-Deluxe-Kick-n-Play-Piano-Gym.jpg",
+    "subCategory": "Infant Toys",
+    "category_id": 9
+  },
+  {
+    "toyId": 44,
+    "toyName": "Musical Baby Toys",
+    "sellerName": "BabyWorld",
+    "sellerEmail": "sales@babyworld.com",
+    "price": 24.99,
+    "rating": 4.6,
+    "availableQuantity": 100,
+    "description": "Interactive musical toys that stimulate hearing, rhythm, and play for infants.",
+    "pictureURL": "https://i.ibb.co.com/XfyLFtJX/Fisher-Price-Music-Bundle.jpg",
+    "subCategory": "Infant Toys",
+    "category_id": 11
+  },
+  {
+    "toyId": 45,
+    "toyName": "Little People Playset",
+    "sellerName": "BabyWorld",
+    "sellerEmail": "sales@babyworld.com",
+    "price": 24.99,
+    "rating": 4.6,
+    "availableQuantity": 110,
+    "description": "Little People playset with figures and vehicles for imaginative play.",
+    "pictureURL": "https://i.ibb.co.com/jX5SW1h/Fisher-Price-Fisher-Price-Little-People-Big-ABC-Animal-Train.jpg",
+    "subCategory": "Infant Toys",
+    "category_id": 5
+  },
+  {
+    "toyId": 46,
+    "toyName": "Baby Learning Set",
+    "sellerName": "BabyWorld",
+    "sellerEmail": "sales@babyworld.com",
+    "price": 34.99,
+    "rating": 4.7,
+    "availableQuantity": 90,
+    "description": "Educational toys for toddlers to learn letters, numbers, and sounds.",
+    "pictureURL": "https://i.ibb.co.com/Z11JnHvR/Leap-Frog-Letter-Factory-Apple-TV.jpg",
+    "subCategory": "Infant Toys",
+    "category_id": 5
+  },
+  {
+    "toyId": 47,
+    "toyName": "Baby Activity Pack",
+    "sellerName": "FunZone Toys",
+    "sellerEmail": "info@funzonetoys.com",
+    "price": 29.99,
+    "rating": 4.5,
+    "availableQuantity": 75,
+    "description": "Set of developmental toys for infants and toddlers.",
+    "pictureURL": "https://i.ibb.co.com/XxKTstFV/Fisher-Price-Deluxe-Kick-n-Play-Piano-Gym.jpg",
+    "subCategory": "Infant Toys",
+    "category_id": 5
+  },
+  {
+    "toyId": 48,
+    "toyName": "Sensory Baby Toys",
+    "sellerName": "BabyWorld",
+    "sellerEmail": "sales@babyworld.com",
+    "price": 19.99,
+    "rating": 4.4,
+    "availableQuantity": 90,
+    "description": "Soft and colorful sensory toys for babies to explore textures and shapes.",
+    "pictureURL": "https://i.ibb.co.com/XfyLFtJX/Fisher-Price-Music-Bundle.jpg",
+    "subCategory": "Infant Toys",
+    "category_id": 5
+  },
+  {
+    "toyId": 49,
+    "toyName": "Nerf Mega Blaster",
+    "sellerName": "Action Toys",
+    "sellerEmail": "info@actiontoys.com",
+    "price": 39.99,
+    "rating": 4.6,
+    "availableQuantity": 70,
+    "description": "High-powered Nerf blaster for outdoor fun.",
+    "pictureURL": "https://i.ibb.co.com/VcWDcZSJ/Nerf-Rival-Vision-XXII-800-Blaster-Most-Accurate-Rival-System-Adjustable-Sight-Integrated-Magazine-8.jpg",
+    "subCategory": "Outdoor Toys",
+    "category_id": 6
+  },
+  {
+    "toyId": 50,
+    "toyName": "Water Gun Set",
+    "sellerName": "FunZone Toys",
+    "sellerEmail": "info@funzonetoys.com",
+    "price": 19.99,
+    "rating": 4.5,
+    "availableQuantity": 80,
+    "description": "Outdoor water guns for summer fun.",
+    "pictureURL": "https://i.ibb.co.com/35GtgC6n/Nerf-Elite-2-0-Commander-RD-6-Dart-Blaster-36.jpg",
+    "subCategory": "Outdoor Toys",
+    "category_id": 6
+  },
+  {
+    "toyId": 51,
+    "toyName": "Soccer Ball Set",
+    "sellerName": "Sports & Fun",
+    "sellerEmail": "contact@sportsfun.com",
+    "price": 14.99,
+    "rating": 4.4,
+    "availableQuantity": 60,
+    "description": "Soccer balls for kids to play outdoors.",
+    "pictureURL": "https://i.ibb.co.com/35GtgC6n/Nerf-Elite-2-0-Commander-RD-6-Dart-Blaster-36.jpg",
+    "subCategory": "Outdoor Toys",
+    "category_id": 6
+  },
+  {
+    "toyId": 52,
+    "toyName": "Frisbee Flying Disc",
+    "sellerName": "FunZone Toys",
+    "sellerEmail": "info@funzonetoys.com",
+    "price": 9.99,
+    "rating": 4.5,
+    "availableQuantity": 100,
+    "description": "Classic frisbee for outdoor play and exercise.",
+    "pictureURL": "https://i.ibb.co.com/VcWDcZSJ/Nerf-Rival-Vision-XXII-800-Blaster-Most-Accurate-Rival-System-Adjustable-Sight-Integrated-Magazine-8.jpg",
+    "subCategory": "Outdoor Toys",
+    "category_id": 6
+  },
+  {
+    "toyId": 53,
+    "toyName": "Jump Rope Set",
+    "sellerName": "FunZone Toys",
+    "sellerEmail": "info@funzonetoys.com",
+    "price": 7.99,
+    "rating": 4.3,
+    "availableQuantity": 150,
+    "description": "Fun jump ropes to keep kids active outdoors.",
+    "pictureURL": "https://i.ibb.co.com/35GtgC6n/Nerf-Elite-2-0-Commander-RD-6-Dart-Blaster-36.jpg",
+    "subCategory": "Outdoor Toys",
+    "category_id": 9
+  },
+  {
+    "toyId": 54,
+    "toyName": "Outdoor Sports Kit",
+    "sellerName": "Action Toys",
+    "sellerEmail": "info@actiontoys.com",
+    "price": 29.99,
+    "rating": 4.6,
+    "availableQuantity": 70,
+    "description": "Set of outdoor sports toys for fun activities.",
+    "pictureURL": "https://i.ibb.co.com/VcWDcZSJ/Nerf-Rival-Vision-XXII-800-Blaster-Most-Accurate-Rival-System-Adjustable-Sight-Integrated-Magazine-8.jpg",
+    "subCategory": "Outdoor Toys",
+    "category_id": 9
+  },
+
+  {
+    "toyId": 55,
+    "toyName": "Transformers Deluxe Figure",
+    "sellerName": "Action Toys",
+    "sellerEmail": "info@actiontoys.com",
+    "price": 24.99,
+    "rating": 4.7,
+    "availableQuantity": 90,
+    "description": "Transformers action figure with vehicle mode.",
+    "pictureURL": "https://i.ibb.co.com/k6v5Wqqb/AULDEY-AAE-Transformers-Blind-Box-Movable-Figure-Detailed-Paint-Kids-Toy-Nostalgia-Accessory.jpg",
+    "subCategory": "Action Figures",
+    "category_id": 7
+  },
+  {
+    "toyId": 56,
+    "toyName": "Robot Warrior Figure",
+    "sellerName": "FunZone Toys",
+    "sellerEmail": "info@funzonetoys.com",
+    "price": 19.99,
+    "rating": 4.5,
+    "availableQuantity": 70,
+    "description": "Action figure robot for battles and adventure.",
+    "pictureURL": "https://i.ibb.co.com/k6v5Wqqb/AULDEY-AAE-Transformers-Blind-Box-Movable-Figure-Detailed-Paint-Kids-Toy-Nostalgia-Accessory.jpg",
+    "subCategory": "Action Figures",
+    "category_id": 7
+  },
+  {
+    "toyId": 57,
+    "toyName": "Superhero Action Set",
+    "sellerName": "Action Toys",
+    "sellerEmail": "info@actiontoys.com",
+    "price": 29.99,
+    "rating": 4.6,
+    "availableQuantity": 80,
+    "description": "Superhero figures for imaginative action play.",
+    "pictureURL": "https://i.ibb.co.com/35GtgC6n/Nerf-Elite-2-0-Commander-RD-6-Dart-Blaster-36.jpg",
+    "subCategory": "Action Figures",
+    "category_id": 7
+  },
+  {
+    "toyId": 58,
+    "toyName": "Battle Robot Pack",
+    "sellerName": "FunZone Toys",
+    "sellerEmail": "info@funzonetoys.com",
+    "price": 34.99,
+    "rating": 4.7,
+    "availableQuantity": 60,
+    "description": "Robot action figures for epic battles.",
+    "pictureURL": "https://i.ibb.co.com/k6v5Wqqb/AULDEY-AAE-Transformers-Blind-Box-Movable-Figure-Detailed-Paint-Kids-Toy-Nostalgia-Accessory.jpg",
+    "subCategory": "Action Figures",
+    "category_id": 7
+  },
+  {
+    "toyId": 59,
+    "toyName": "Fantasy Hero Figure",
+    "sellerName": "Action Toys",
+    "sellerEmail": "info@actiontoys.com",
+    "price": 22.99,
+    "rating": 4.5,
+    "availableQuantity": 90,
+    "description": "Action figure for imaginative story play.",
+    "pictureURL": "https://i.ibb.co.com/35GtgC6n/Nerf-Elite-2-0-Commander-RD-6-Dart-Blaster-36.jpg",
+    "subCategory": "Action Figures",
+    "category_id": 10
+  },
+  {
+    "toyId": 60,
+    "toyName": "Adventure Robot Pack",
+    "sellerName": "FunZone Toys",
+    "sellerEmail": "info@funzonetoys.com",
+    "price": 27.99,
+    "rating": 4.6,
+    "availableQuantity": 75,
+    "description": "Robot action figures for creative adventures.",
+    "pictureURL": "https://i.ibb.co.com/k6v5Wqqb/AULDEY-AAE-Transformers-Blind-Box-Movable-Figure-Detailed-Paint-Kids-Toy-Nostalgia-Accessory.jpg",
+    "subCategory": "Action Figures",
+    "category_id": 10
+  },
+
+  {
+    "toyId": 61,
+    "toyName": "Melissa & Doug Puzzle Set",
+    "sellerName": "Creative Kids Store",
+    "sellerEmail": "support@creativekids.com",
+    "price": 14.99,
+    "rating": 4.8,
+    "availableQuantity": 150,
+    "description": "Wooden puzzles to improve problem-solving skills.",
+    "pictureURL": "https://i.ibb.co.com/kg396tVr/Melissa-And-Doug-Wooden-Farm-Play-Set-And-Separate-Puzzle.jpg",
+    "subCategory": "Puzzles",
+    "category_id": 8
+  },
+  {
+    "toyId": 62,
+    "toyName": "Ravensburger Puzzle 1000 pcs",
+    "sellerName": "Creative Kids Store",
+    "sellerEmail": "support@creativekids.com",
+    "price": 19.99,
+    "rating": 4.8,
+    "availableQuantity": 80,
+    "description": "Challenging 1000-piece puzzle for mind stimulation.",
+    "pictureURL": "https://i.ibb.co.com/TBCZtwp1/Ravenburger-Games-Ravensburger-Library-1000-Piece-Puzzle-Buy-1-Get-1-Half-Price-Color-Brown-Cream-Si.jpg",
+    "subCategory": "Puzzles",
+    "category_id": 8
+  },
+  {
+    "toyId": 63,
+    "toyName": "Puzzle Fun Pack",
+    "sellerName": "FunZone Toys",
+    "sellerEmail": "info@funzonetoys.com",
+    "price": 12.99,
+    "rating": 4.5,
+    "availableQuantity": 100,
+    "description": "Set of 3 small puzzles for kids.",
+    "pictureURL": "https://i.ibb.co.com/kg396tVr/Melissa-And-Doug-Wooden-Farm-Play-Set-And-Separate-Puzzle.jpg",
+    "subCategory": "Puzzles",
+    "category_id": 8
+  },
+  {
+    "toyId": 64,
+    "toyName": "Brain Teaser Puzzles",
+    "sellerName": "Creative Kids Store",
+    "sellerEmail": "support@creativekids.com",
+    "price": 15.99,
+    "rating": 4.6,
+    "availableQuantity": 90,
+    "description": "Set of brain teasers to challenge kids.",
+    "pictureURL": "https://i.ibb.co.com/TBCZtwp1/Ravenburger-Games-Ravensburger-Library-1000-Piece-Puzzle-Buy-1-Get-1-Half-Price-Color-Brown-Cream-Si.jpg",
+    "subCategory": "Puzzles",
+    "category_id": 8
+  },
+  {
+    "toyId": 65,
+    "toyName": "Wooden Puzzle Pack",
+    "sellerName": "FunZone Toys",
+    "sellerEmail": "info@funzonetoys.com",
+    "price": 14.99,
+    "rating": 4.7,
+    "availableQuantity": 70,
+    "description": "High-quality wooden puzzles for children.",
+    "pictureURL": "https://i.ibb.co.com/kg396tVr/Melissa-And-Doug-Wooden-Farm-Play-Set-And-Separate-Puzzle.jpg",
+    "subCategory": "Puzzles",
+    "category_id": 11
+  },
+  {
+    "toyId": 66,
+    "toyName": "Puzzle Challenge Set",
+    "sellerName": "Creative Kids Store",
+    "sellerEmail": "support@creativekids.com",
+    "price": 16.99,
+    "rating": 4.8,
+    "availableQuantity": 60,
+    "description": "Challenging puzzle set for older kids.",
+    "pictureURL": "https://i.ibb.co.com/TBCZtwp1/Ravenburger-Games-Ravensburger-Library-1000-Piece-Puzzle-Buy-1-Get-1-Half-Price-Color-Brown-Cream-Si.jpg",
+    "subCategory": "Puzzles",
+    "category_id": 11
   }
 ]

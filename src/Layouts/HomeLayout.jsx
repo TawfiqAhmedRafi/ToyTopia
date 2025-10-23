@@ -3,6 +3,7 @@ import Navbar from '../Components/Navbar';
 import Banner from '../Components/Banner';
 import Footer from '../Components/Footer';
 import LeftAside from '../Components/HomeLayout/LeftAside';
+import { Outlet } from 'react-router';
 
 const HomeLayout = () => {
     return (
@@ -11,9 +12,12 @@ const HomeLayout = () => {
                 <Navbar></Navbar>
                 <Banner></Banner>
             </header>
-          <main className='grid grid-cols-1 md:grid-cols-9 px-5 md:px-8'>
+          <main className='grid grid-cols-1 md:grid-cols-9 gap-5 px-5 md:px-8'>
             <section className="left md:col-span-2">
                 <LeftAside></LeftAside>
+            </section>
+            <section className='md: col-span-7'>
+                <Outlet></Outlet>
             </section>
           </main>
           <footer className='px-5 md:px-8'>

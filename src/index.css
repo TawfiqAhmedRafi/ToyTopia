@@ -46,3 +46,6 @@ body, p, li {
     font-family: 'Poppins', sans-serif ;
   }
 }
+a.active{
+  @apply bg-primary
+}
