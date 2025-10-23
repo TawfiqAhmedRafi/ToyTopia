@@ -40,17 +40,42 @@ const Navbar = () => {
             {links}
           </ul>
         </div>
-        <Link to="/" className="flex items-center logo font-semibold text-xl">
+        <Link to="/" className="flex items-center logo  text-primary  text-2xl font-bold">
           <img className="w-15" src={logoImg} alt="" />{" "}
-          <span className="text-primary text-2xl font-bold">ToyTopia</span>{" "}
+          <span className="">ToyTopia</span>{" "}
         </Link>
       </div>
       <div className="navbar-center hidden lg:flex">
         <ul className="menu menu-horizontal px-1">{links}</ul>
       </div>
-      <div className="navbar-end flex gap-5 ">
+      {/* <div tabIndex="-1" className="navbar-end flex gap-5 ">
         <a className="btn  btn-primary outline-0 shadow-none">Login</a>
         <a className="btn  btn-primary outline-0 shadow-none">Register</a>
+      </div> */}
+      <div className="navbar-end">
+        {/* Desktop Buttons */}
+        <div className="hidden md:flex gap-5">
+          <a className="btn btn-primary outline-0 shadow-none">Login</a>
+          <a className="btn btn-primary outline-0 shadow-none">Register</a>
+        </div>
+
+        {/* Mobile Dropdown */}
+        <div className="dropdown md:hidden">
+          <label tabIndex={0} className="btn btn-primary outline-0 shadow-none">
+            Menu
+          </label>
+          <ul
+            tabIndex={0}
+            className="dropdown-content menu p-2 shadow bg-base-100 rounded-box w-32 mt-2"
+          >
+            <li>
+              <a>Login</a>
+            </li>
+            <li>
+              <a>Register</a>
+            </li>
+          </ul>
+        </div>
       </div>
     </div>
   );
