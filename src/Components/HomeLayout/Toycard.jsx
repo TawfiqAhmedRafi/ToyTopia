@@ -14,7 +14,7 @@ const ToyCard = ({ toys }) => {
     pictureURL,
   } = toys;
   return (
-    <div className=" card bg-base-100  shadow-md hover:shadow-lg transition-shadow rounded-xl overflow-hidden">
+    <div className=" card bg-base-100  shadow-md transition duration-300 hover:-translate-y-2 hover:shadow-xl rounded-xl overflow-hidden">
     
 
       {/* Toy Title */}

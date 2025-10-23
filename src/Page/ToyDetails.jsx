@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import Navbar from '../Components/Navbar';
 import { useLoaderData, useParams } from 'react-router';
 import ToysDetailsCard from '../Components/ToysDetailsCard';
+import Footer from '../Components/Footer';
 
 const ToyDetails = () => {
     const data = useLoaderData();
@@ -28,6 +29,7 @@ const ToyDetails = () => {
             </section>
 
             </main>
+            <Footer></Footer>
            
         </div>
     );

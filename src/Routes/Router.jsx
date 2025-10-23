@@ -4,6 +4,9 @@ import Home from "../Page/Home";
 import CategoryToys from "../Page/CategoryToys";
 import Loading from "../Page/Loading";
 import ToyDetails from "../Page/ToyDetails";
+import Login from "../Page/Login";
+import Register from "../Page/Register";
+import AuthLayout from "../Layouts/AuthLayout";
 
 const router = createBrowserRouter([
   {
@@ -28,6 +31,25 @@ const router = createBrowserRouter([
     loader : ()=>fetch("/toys.json"),
      hydrateFallbackElement : <Loading></Loading>
 
+  },
+  {
+    path : "/auth",
+    element : <AuthLayout></AuthLayout>,
+    children :[
+        {
+            path : "/auth/login",
+            element : <Login></Login>
+        },
+        {
+            path : "/auth/register",
+            element :<Register></Register>
+        },
+      
+    ]
+  },
+  {
+    path : "/profile",
+    element : <h2>my profile</h2>
   }
 
   

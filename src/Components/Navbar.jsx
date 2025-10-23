@@ -1,19 +1,9 @@
 import React from "react";
-import { Link } from "react-router";
+import { Link, NavLink } from "react-router";
 import logoImg from "../assets/logo.png";
 const Navbar = () => {
-  const links = (
-    <>
-      <li>
-        <a>Home</a>
-      </li>
-      <li>
-        <a>Profile</a>
-      </li>
-    </>
-  );
   return (
-    <div className="navbar bg-base-100 shadow-sm px-5 md:px-8 ">
+    <div className="navbar bg-base-100  px-5 md:px-8 ">
       <div className="navbar-start ">
         <div className="dropdown">
           <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -35,44 +25,68 @@ const Navbar = () => {
           </div>
           <ul
             tabIndex="-1"
-            className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
+            className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow fredoka-font "
           >
-            {links}
+           <li>
+            <NavLink to="/">Home</NavLink>
+          </li>
+          <li>
+            <NavLink to="/profile">Profile</NavLink>
+          </li>
+
           </ul>
         </div>
-        <Link to="/" className="flex items-center logo  text-primary  text-2xl font-bold">
+        <Link
+          to="/"
+          className="flex items-center logo  text-primary  text-2xl font-bold"
+        >
           <img className="w-15" src={logoImg} alt="" />{" "}
           <span className="">ToyTopia</span>{" "}
         </Link>
       </div>
-      <div className="navbar-center hidden lg:flex">
-        <ul className="menu menu-horizontal px-1">{links}</ul>
+      <div className="navbar-center hidden lg:flex fredoka-font text-secondary font-semibold">
+        <ul className=" menu menu-horizontal px-1 ">
+          {" "}
+          <li>
+            <NavLink to="/">Home</NavLink>
+          </li>
+          <li>
+            <NavLink to="/profile">Profile</NavLink>
+          </li>
+        </ul>
       </div>
-      {/* <div tabIndex="-1" className="navbar-end flex gap-5 ">
-        <a className="btn  btn-primary outline-0 shadow-none">Login</a>
-        <a className="btn  btn-primary outline-0 shadow-none">Register</a>
-      </div> */}
+
       <div className="navbar-end">
         {/* Desktop Buttons */}
-        <div className="hidden md:flex gap-5">
-          <a className="btn btn-primary outline-0 shadow-none">Login</a>
-          <a className="btn btn-primary outline-0 shadow-none">Register</a>
+        <div className="hidden md:flex gap-5 fredoka-font">
+          <NavLink
+            to="/auth/login"
+            className="btn btn-primary outline-0 shadow-none"
+          >
+            Login
+          </NavLink>
+          <NavLink
+            to="/auth/register"
+            className="btn btn-primary outline-0 shadow-none"
+          >
+            Register
+          </NavLink>
         </div>
 
         {/* Mobile Dropdown */}
-        <div className="dropdown md:hidden">
+        <div className="dropdown md:hidden fredoka-font">
           <label tabIndex={0} className="btn btn-primary outline-0 shadow-none">
             Menu
           </label>
           <ul
             tabIndex={0}
-            className="dropdown-content menu p-2 shadow bg-base-100 rounded-box w-32 mt-2"
+            className="dropdown-content menu p-1 shadow bg-base-100 rounded-box w-23 mt-2"
           >
             <li>
-              <a>Login</a>
+              <NavLink to="/auth/login">Login</NavLink>
             </li>
             <li>
-              <a>Register</a>
+              <NavLink to="/auth/register">Register</NavLink>
             </li>
           </ul>
         </div>
