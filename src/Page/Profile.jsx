@@ -3,7 +3,7 @@ import Navbar from "../Components/Navbar";
 import Footer from "../Components/Footer";
 import { AuthContext } from "../Provider/AuthProvider";
 import { Link } from "react-router";
-
+import swal from "sweetalert";
 const Profile = () => {
   const { user, updateUser, setUser } = use(AuthContext);
   console.log(user);
@@ -18,7 +18,12 @@ const Profile = () => {
         setUser({ ...user, displayName: name, photoURL: photo });
       })
       .catch((error) => console.log(error));
-    
+    swal({
+      title: "Success!",
+      text: "Profile Updated successfully 🎉",
+      icon: "success",
+      button: "OK",
+    });
     e.target.reset();
   };
   return (
@@ -97,7 +102,7 @@ const Profile = () => {
                 />
 
                 <button type="submit" className="btn btn-primary mt-4">
-                  Save
+                  Save Changes
                 </button>
               </fieldset>
             </form>

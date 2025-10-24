@@ -3,23 +3,26 @@ import { Link, NavLink } from "react-router";
 import logoImg from "../assets/logo.png";
 import { AuthContext } from "../Provider/AuthProvider";
 import { toast } from "react-toastify";
+import Loading from "../Page/Loading";
 const Navbar = () => {
-  const { user , logOut } = use(AuthContext);
-  const handleLogOut=()=>{
-   logOut().then(() => {
-  toast.success("Logged out successfully!", {
-  position: "top-right",
-  autoClose: 2000, // 2 seconds
-  hideProgressBar: false,
-  closeOnClick: true,
-  pauseOnHover: true,
-  draggable: true,
-  progress: undefined,
-});
-}).catch((error) => {
-  console.log(error)
-});
-  }
+  const { user, logOut, loading } = use(AuthContext);
+  const handleLogOut = () => {
+    logOut()
+      .then(() => {
+        toast.success("Logged out successfully!", {
+          position: "top-right",
+          autoClose: 2000, // 2 seconds
+          hideProgressBar: false,
+          closeOnClick: true,
+          pauseOnHover: true,
+          draggable: true,
+          progress: undefined,
+        });
+      })
+      .catch((error) => {
+        console.log(error);
+      });
+  };
   return (
     <div className="navbar bg-base-100  px-5 md:px-8 ">
       <div className="navbar-start ">
@@ -46,7 +49,7 @@ const Navbar = () => {
             className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow fredoka-font "
           >
             <li>
-              <NavLink  to="/">Home</NavLink>
+              <NavLink to="/">Home</NavLink>
             </li>
             <li>
               <NavLink to="/profile">Profile</NavLink>
@@ -65,7 +68,7 @@ const Navbar = () => {
         <ul className=" menu menu-horizontal px-1 ">
           {" "}
           <li>
-            <NavLink  to="/">Home</NavLink>
+            <NavLink to="/">Home</NavLink>
           </li>
           <li>
             <NavLink to="/profile">Profile</NavLink>
@@ -76,9 +79,11 @@ const Navbar = () => {
       <div className="navbar-end">
         {/* laptop Buttons */}
         <div className="hidden md:flex gap-5 fredoka-font">
-          {user ? <>
-          <img
-                src={user.photoURL} 
+          {loading ?  <span className="loading loading-bars text-primary loading-xl"></span> : user ? (
+           
+            <>
+              <img
+                src={user.photoURL}
                 alt="User"
                 className="w-10 h-10 rounded-full"
               />
@@ -88,73 +93,73 @@ const Navbar = () => {
               >
                 Logout
               </button>
-          </> : <>
-          <NavLink
-          
-            to="/auth/login"
-            className="btn btn-primary outline-0 shadow-none"
-          >
-            Login
-          </NavLink> 
-          <NavLink
-            to="/auth/register"
-            className="btn btn-primary outline-0 shadow-none"
-          >
-            Register
-          </NavLink>
-          </>}
-          
-          
+            </>
+          ) : (
+            
+            <>
+              <NavLink
+                to="/auth/login"
+                className="btn btn-primary outline-0 shadow-none"
+              >
+                Login
+              </NavLink>
+              <NavLink
+                to="/auth/register"
+                className="btn btn-primary outline-0 shadow-none"
+              >
+                Register
+              </NavLink>
+            </>
+          )}
         </div>
 
         {/* Mobile Dropdown */}
-      
-  <div className="dropdown md:hidden fredoka-font">
-  <label tabIndex={0} className="btn btn-primary outline-0 shadow-none">
-    Menu
-  </label>
-  <ul
-    tabIndex={0}
-    className="dropdown-content menu p-0 shadow bg-base-100 rounded-box mt-2 min-w-max"
-  >
-    {user ? (
-      <>
-        <li className="flex items-center gap-2 px-3 py-2">
-          <img
-            src={user.photoURL}
-            alt="User"
-            className="w-10 h-10 rounded-full"
-          />
-          
-        </li>
-        <li>
-          <button
-            onClick={handleLogOut}
-            className="btn btn-primary btn-sm w-full m-0 p-1 outline-0 shadow-none"
+
+        <div className="dropdown md:hidden fredoka-font">
+          <label tabIndex={0} className="btn btn-primary outline-0 shadow-none">
+            Menu
+          </label>
+          <ul
+            tabIndex={0}
+            className="dropdown-content menu p-0 shadow bg-base-100 rounded-box mt-2 min-w-max"
           >
-            Logout
-          </button>
-        </li>
-      </>
-    ) : (
-      <>
-        <li>
-          <NavLink to="/auth/login" className="block px-3 py-2 text-sm">
-            Login
-          </NavLink>
-        </li>
-        <li>
-          <NavLink to="/auth/register" className="block px-3 py-2 text-sm">
-            Register
-          </NavLink>
-        </li>
-      </>
-    )}
-  </ul>
-</div>
-
-
-        
+            {user ? (
+              <>
+                <li className="flex items-center gap-2 px-3 py-2">
+                  <img
+                    src={user.photoURL}
+                    alt="User"
+                    className="w-10 h-10 rounded-full"
+                  />
+                </li>
+                <li>
+                  <button
+                    onClick={handleLogOut}
+                    className="btn btn-primary btn-sm w-full m-0 p-1 outline-0 shadow-none"
+                  >
+                    Logout
+                  </button>
+                </li>
+              </>
+            ) : (
+              <>
+                <li>
+                  <NavLink to="/auth/login" className="block px-3 py-2 text-sm">
+                    Login
+                  </NavLink>
+                </li>
+                <li>
+                  <NavLink
+                    to="/auth/register"
+                    className="block px-3 py-2 text-sm"
+                  >
+                    Register
+                  </NavLink>
+                </li>
+              </>
+            )}
+          </ul>
+        </div>
       </div>
     </div>
   );
