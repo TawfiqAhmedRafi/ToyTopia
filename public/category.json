@@ -2,49 +2,54 @@
   {
      "categoryId": 0,
     "categoryName": "All Toys"
-  },
+  }
+  ,
   {
     "categoryId": 1,
-    "categoryName": "Building Blocks"
+    "categoryName": "Popular Toys"
   },
   {
     "categoryId": 2,
-    "categoryName": "Arts & Crafts"
+    "categoryName": "Building Blocks"
   },
   {
     "categoryId": 3,
-    "categoryName": "Vehicles"
+    "categoryName": "Arts & Crafts"
   },
   {
     "categoryId": 4,
-    "categoryName": "Dolls"
+    "categoryName": "Vehicles"
   },
   {
     "categoryId": 5,
-    "categoryName": "Infant Toys"
+    "categoryName": "Dolls"
   },
   {
     "categoryId": 6,
-    "categoryName": "Outdoor Toys"
+    "categoryName": "Infant Toys"
   },
   {
     "categoryId": 7,
-    "categoryName": "Action Figures"
+    "categoryName": "Outdoor Toys"
   },
   {
     "categoryId": 8,
-    "categoryName": "Puzzles"
+    "categoryName": "Action Figures"
   },
   {
     "categoryId": 9,
-    "categoryName": "Board Games"
+    "categoryName": "Puzzles"
   },
   {
     "categoryId": 10,
-    "categoryName": "Educational Toys"
+    "categoryName": "Board Games"
   },
   {
     "categoryId": 11,
+    "categoryName": "Educational Toys"
+  },
+  {
+    "categoryId": 12,
     "categoryName": "Classic Toys"
   }
 ]

@@ -1,5 +1,5 @@
 [
-  {
+ {
     "toyId": 1,
     "toyName": "Lego Classic Bricks",
     "sellerName": "Toys R Us Local",
@@ -10,7 +10,7 @@
     "description": "A timeless set of colorful Lego bricks that encourages creativity and problem-solving. Kids can build anything they imagine, from houses to vehicles. Perfect for developing spatial awareness, hand-eye coordination, and fine motor skills. Includes multiple shapes and colors to inspire open-ended play. Compatible with other LEGO sets, allowing endless expansion. Ideal for group play or solo building sessions.",
     "pictureURL": "https://i.ibb.co.com/Kc9R296D/LEGO-Parts-3001-10pcs-2x4-Choose-Color-Bricks-e-Bay.jpg",
     "subCategory": "Building Blocks",
-    "category_id": 1
+    "category_id": 2
   },
   {
     "toyId": 2,
@@ -23,7 +23,7 @@
     "description": "Large, colorful blocks perfect for toddlers. Promotes motor skills and imaginative play. Designed for little hands, easy to stack and pull apart safely. Helps children learn colors, shapes, and patterns while having fun. Durable and safe for everyday play, with non-toxic materials. Encourages cooperative play and sharing when used with siblings or friends.",
     "pictureURL": "https://i.ibb.co.com/JW8gSQFf/6139479f5795f71cfa048aeb591e6bd3.png",
     "subCategory": "Building Blocks",
-    "category_id": 1
+    "category_id": 2
   },
   {
     "toyId": 3,
@@ -36,7 +36,7 @@
     "description": "A fun Play-Doh set with multiple colors. Encourages creativity and fine motor skills in children. Includes tools for cutting, molding, and shaping fun designs. Great for sensory play and imaginative expression. Helps kids explore textures while developing hand strength and coordination. Perfect for home, school, or creative group activities.",
     "pictureURL": "https://i.ibb.co.com/Hf5GM0hB/Play-Doh-Little-Chef-Starter-Set.jpg",
     "subCategory": "Arts & Crafts",
-    "category_id": 2
+    "category_id": 3
   },
   {
     "toyId": 4,
@@ -49,7 +49,7 @@
     "description": "Exciting Hot Wheels track set for endless racing fun. Perfect for young car enthusiasts. Comes with multiple track pieces to create loops, twists, and jumps. Encourages problem-solving and planning as kids design new track layouts. Compatible with other Hot Wheels cars for expanded play. Ideal for competitive races or imaginative solo adventures.",
     "pictureURL": "https://i.ibb.co.com/gZcCyNJw/a7ee404b-388e-4c69-84f7-8a093be90ec4.jpg",
     "subCategory": "Vehicles",
-    "category_id": 3
+    "category_id": 4
   },
   {
     "toyId": 5,
@@ -62,7 +62,8 @@
     "description": "A luxurious Barbie Dreamhouse with multiple rooms and accessories for hours of imaginative play. Includes furniture, dolls, and decorative accessories to inspire storytelling. Promotes social and role-playing skills. Designed with vibrant colors and durable materials for long-lasting fun. Great for collaborative play with friends or solo adventures. Can be combined with other Barbie sets for bigger imaginative scenarios.",
     "pictureURL": "https://i.ibb.co.com/nsKg598h/Barbie-Dreamhouse-Adventures-Series.jpg",
     "subCategory": "Dolls",
-    "category_id": 10
+    "category_id": 11,
+     "popularity": "yes"
   },
   {
     "toyId": 6,
@@ -75,7 +76,7 @@
     "description": "Interactive baby gym with hanging toys and lights to stimulate development and play. Encourages visual tracking, grasping, and reaching skills. Includes sounds, textures, and mirrors to keep babies engaged. Promotes tummy time and strengthens core muscles. Safe, non-toxic materials designed for infants. A perfect early learning toy for sensory and motor development.",
     "pictureURL": "https://i.ibb.co.com/XxKTstFV/Fisher-Price-Deluxe-Kick-n-Play-Piano-Gym.jpg",
     "subCategory": "Infant Toys",
-    "category_id": 5
+    "category_id": 6
   },
   {
     "toyId": 7,
@@ -86,9 +87,9 @@
     "rating": 4.5,
     "availableQuantity": 60,
     "description": "Shoot and play with the Nerf Elite Blaster. Safe foam darts and fun action for kids aged 6+. Encourages active outdoor play and coordination. Includes precision aiming for competitive battles. Easy to reload and safe for indoor use. Ideal for friendly competitions or solo target practice. Durable construction ensures long-lasting fun.",
-    "pictureURL": "https://i.ibb.co.com/35GtgC6n/Nerf-Elite-2-0-Commander-RD-6-Dart-Blaster-36.jpg",
+    "pictureURL": "https://i.ibb.co.com/35GtgC6n/Nerf-Elite-2-0-Commander-RD-6-Dart-Blaster-36.jpg",      
     "subCategory": "Outdoor Toys",
-    "category_id": 6
+    "category_id": 7
   },
   {
     "toyId": 8,
@@ -101,7 +102,7 @@
     "description": "Remote-controlled stunt car that can flip, spin, and race over obstacles. Hours of fun for kids and teens. Durable design for indoor and outdoor play. Easy-to-use controls for beginners and advanced drivers. Encourages problem-solving and spatial awareness. Perfect for solo fun or racing with friends. Rechargeable battery ensures long playtime.",
     "pictureURL": "https://i.ibb.co/LdjP3gkb/JOYBUY-4-WD-Gesture-Sensing-RC-Stunt-Car-360-Remote-Twist-Off-Road-Toy-Green.jpg",
     "subCategory": "Vehicles",
-    "category_id": 3
+    "category_id": 4
   },
   {
     "toyId": 9,
@@ -114,7 +115,7 @@
     "description": "Set of 64 vibrant crayons for endless coloring and creativity. Non-toxic and safe for children. Helps develop fine motor skills and color recognition. Ideal for school projects or home art activities. Encourages imaginative drawing and learning. Long-lasting and resistant to breakage for extended use.",
     "pictureURL": "https://i.ibb.co.com/jv9Z3PLv/Crayola-Crayons-Set-of-96.jpg",
     "subCategory": "Arts & Crafts",
-    "category_id": 2
+    "category_id": 3
   },
   {
     "toyId": 10,
@@ -127,7 +128,7 @@
     "description": "Classic Monopoly board game for family fun and strategy learning. Teaches money management and negotiation skills. Suitable for 2–8 players and various age groups. Comes with property cards, tokens, and play money. Encourages strategic thinking and social interaction. Perfect for family game nights and friendly competition.",
     "pictureURL": "https://i.ibb.co/LXZ1qWvW/Monopoly-Knockout-Board-Game-for-2-8-Players-Ages-8-Family-Party-Game-BNIB-195166251936-e-Bay.jpg",
     "subCategory": "Board Games",
-    "category_id": 9
+    "category_id": 10
   },
   {
     "toyId": 11,
@@ -140,7 +141,8 @@
     "description": "Advanced LEGO Technic set for building a fully functional car model with gears and steering. Promotes engineering and problem-solving skills. Includes detailed instructions and realistic car features. Compatible with other LEGO Technic sets for extended builds. Encourages STEM learning and critical thinking. Ideal for hobbyists and older kids seeking a challenge.",
     "pictureURL": "https://i.ibb.co/QvHdPDZr/LEGO-Technic-Ferrari-FXX-K-Set-Model-Car-Kit-STEM-Building-Toy-42212.jpg",
     "subCategory": "Building Blocks",
-    "category_id": 1
+    "category_id": 2,
+     "popularity": "yes"
   },
   {
     "toyId": 12,
@@ -153,7 +155,7 @@
     "description": "Transformers action figure that converts between robot and vehicle mode. Promotes imaginative and role-playing play. Durable construction for long-lasting fun. Easy transformation for kids of all ages. Encourages fine motor skills and problem-solving. Collectible for fans of the Transformers series. Great for solo play or group adventures.",
     "pictureURL": "https://i.ibb.co/k6v5Wqqb/AULDEY-AAE-Transformers-Blind-Box-Movable-Figure-Detailed-Paint-Kids-Toy-Nostalgia-Accessory.jpg",
     "subCategory": "Action Figures",
-    "category_id": 7
+    "category_id": 8
   },
   {
     "toyId": 13,
@@ -166,7 +168,8 @@
     "description": "High-quality wooden puzzles that improve problem-solving skills and hand-eye coordination. Made with durable, child-safe materials. Encourages spatial reasoning and cognitive development. Perfect for independent play or guided learning. Promotes patience and focus while having fun. Suitable for a wide range of ages and skill levels.",
     "pictureURL": "https://i.ibb.co/kg396tVr/Melissa-And-Doug-Wooden-Farm-Play-Set-And-Separate-Puzzle.jpg",
     "subCategory": "Puzzles",
-    "category_id": 8
+    "category_id": 9,
+     "popularity": "yes"
   },
   {
     "toyId": 14,
@@ -179,7 +182,7 @@
     "description": "Interactive musical toys that stimulate hearing, rhythm, and play for infants. Encourages auditory learning and hand coordination. Includes lights and sounds to engage senses. Promotes cognitive development and creativity. Made with safe, durable materials for long-lasting use. Perfect for solo or group play in early learning environments.",
     "pictureURL": "https://i.ibb.co/XfyLFtJX/Fisher-Price-Music-Bundle.jpg",
     "subCategory": "Infant Toys",
-    "category_id": 5
+    "category_id": 6
   },
   {
     "toyId": 15,
@@ -192,7 +195,7 @@
     "description": "Exciting Hot Wheels monster truck for stunts and imaginative play. Designed for durability and performance. Can jump, crash, and race on multiple surfaces. Encourages creative storytelling and active play. Suitable for solo or multiplayer fun. Compatible with other Hot Wheels tracks and vehicles for endless adventures.",
     "pictureURL": "https://i.ibb.co/ns6t12dg/Hot-Wheels-Monster-Trucks-Big-Rigs-each.jpg",
     "subCategory": "Vehicles",
-    "category_id": 3
+    "category_id": 4
   },
   {
     "toyId": 16,
@@ -205,7 +208,7 @@
     "description": "Collectible LOL Surprise dolls with multiple accessories inside a surprise ball. Each doll has unique outfits and accessories to discover. Encourages imaginative play and storytelling. Promotes fine motor skills while unwrapping surprises. Great for solo play or sharing with friends. Perfect for collectors and kids alike.",
     "pictureURL": "https://i.ibb.co.com/DHtwK7Np/LOL-Surprise-Dolls.jpg",
     "subCategory": "Dolls",
-    "category_id": 9
+    "category_id": 10
   },
   {
     "toyId": 17,
@@ -218,7 +221,7 @@
     "description": "Interactive tablet for kids with educational games, music, and learning activities. Teaches letters, numbers, and problem-solving skills. Includes age-appropriate content for fun learning. Encourages creativity and cognitive development. Durable and kid-friendly design for safe play. Ideal for early learners and tech-savvy children.",
     "pictureURL": "https://i.ibb.co.com/bMq2wTsN/VTech-Tiny-Tech-Tablet.jpg",
     "subCategory": "Educational Toys",
-    "category_id": 10
+    "category_id": 11
   },
   {
     "toyId": 18,
@@ -231,7 +234,7 @@
     "description": "The classic metal slinky toy for endless walking down stairs fun. Encourages hand-eye coordination and motor skills. Can perform flips, stretches, and creative tricks. Lightweight and portable for on-the-go play. Durable and long-lasting for repeated use. Great for nostalgia or introducing kids to timeless toys.",
     "pictureURL": "https://i.ibb.co.com/B2gkD3LV/3a03c5b2-6a95-45b6-9204-6e0c5095efd6.jpg",
     "subCategory": "Classic Toys",
-    "category_id": 11
+    "category_id": 12
   },
   {
     "toyId": 19,
@@ -242,9 +245,9 @@
     "rating": 4.7,
     "availableQuantity": 40,
     "description": "Playmobil pirate ship with figures, cannons, and treasure for adventurous play. Encourages imaginative storytelling and role-play. Includes movable parts and realistic details. Promotes problem-solving and creativity. Durable and child-safe materials for long-lasting fun. Great for solo or group adventures.",
-    "pictureURL": "https://i.ibb.co.com/fYhBqQzX/Playmobil-Red-Serpent-Pirate-Ship-Playset-5618.jpg",
+    "pictureURL": "https://i.ibb.co.com/fYhBqQzX/Playmobil-Red-Serpent-Pirate-Ship-Playset-5618.jpg",     
     "subCategory": "Action Figures",
-    "category_id": 7
+    "category_id": 8
   },
   {
     "toyId": 20,
@@ -257,7 +260,7 @@
     "description": "LEGO Friends set for building Heartlake City and enjoying creative adventures with friends. Includes mini-doll figures, buildings, and accessories. Encourages storytelling, teamwork, and imaginative play. Helps develop fine motor skills and spatial awareness. Compatible with other LEGO sets for expanded play. Perfect for solo or group creativity.",
     "pictureURL": "https://i.ibb.co.com/9JVcnbT/LEGO-Friends-Heartlake-City-Airport-and-Airplane-Building-Kit.jpg",
     "subCategory": "Building Blocks",
-    "category_id": 1
+    "category_id": 2
   },
   {
     "toyId": 21,
@@ -270,7 +273,7 @@
     "description": "Barbie's stylish convertible car for fun adventures around town. Features a detailed interior and opening doors. Encourages role-play and imaginative scenarios. Can be paired with Barbie dolls and accessories. Durable and kid-friendly for long-lasting play. Perfect for indoor and outdoor driving adventures.",
     "pictureURL": "https://i.ibb.co.com/qMp0K4h4/Barbie-Gift-Set-with-Convertible-Car-Pool-Barbie-Doll-and-Ken-Doll-in-Swimwear.jpg",
     "subCategory": "Dolls",
-    "category_id": 4
+    "category_id": 5
   },
   {
     "toyId": 22,
@@ -283,7 +286,7 @@
     "description": "Interactive toy that helps toddlers learn letters, numbers, and sounds. Features engaging songs and activities for early learning. Encourages literacy, cognitive, and motor skills. Kid-friendly and safe design for daily use. Promotes independent learning and exploration. Ideal for preschoolers and early learners.",
     "pictureURL": "https://i.ibb.co.com/Z11JnHvR/Leap-Frog-Letter-Factory-Apple-TV.jpg",
     "subCategory": "Educational Toys",
-    "category_id": 10
+    "category_id": 11
   },
   {
     "toyId": 23,
@@ -296,7 +299,7 @@
     "description": "Little People playset with figures and vehicles for imaginative play. Encourages storytelling and role-playing skills. Safe, durable construction for toddlers. Helps develop hand-eye coordination and social interaction. Perfect for solo or collaborative play. Includes fun characters and accessories for endless adventures.",
     "pictureURL": "https://i.ibb.co.com/jX5SW1h/Fisher-Price-Fisher-Price-Little-People-Big-ABC-Animal-Train.jpg",
     "subCategory": "Infant Toys",
-    "category_id": 9
+    "category_id": 10
   },
   {
     "toyId": 24,
@@ -309,7 +312,8 @@
     "description": "Challenging 1000-piece puzzle to stimulate the mind and enhance problem-solving skills. Features high-quality printed pieces for easy assembly. Encourages patience, focus, and spatial reasoning. Perfect for solo or group puzzle sessions. Durable and long-lasting for repeated enjoyment. Suitable for children and adults alike.",
     "pictureURL": "https://i.ibb.co.com/TBCZtwp1/Ravenburger-Games-Ravensburger-Library-1000-Piece-Puzzle-Buy-1-Get-1-Half-Price-Color-Brown-Cream-Si.jpg",
     "subCategory": "Puzzles",
-    "category_id": 8
+    "category_id": 9,
+     "popularity": "yes"
   },
   {
     "toyId": 25,
@@ -322,7 +326,7 @@
     "description": "High-powered NERF Rival blaster for competitive play and outdoor fun. Shoots foam balls with accuracy and speed. Encourages teamwork and active play. Durable and designed for safe use with friends. Includes easy-loading magazine for continuous action. Perfect for backyard battles and competitions.",
     "pictureURL": "https://i.ibb.co.com/VcWDcZSJ/Nerf-Rival-Vision-XXII-800-Blaster-Most-Accurate-Rival-System-Adjustable-Sight-Integrated-Magazine-8.jpg",
     "subCategory": "Outdoor Toys",
-    "category_id": 6
+    "category_id": 7
   },
   {
     "toyId": 26,
@@ -335,7 +339,7 @@
     "description": "Classic Thomas & Friends train set with tracks and engines for fun railway adventures. Encourages imaginative play and storytelling. Includes multiple track pieces and engine characters. Durable construction for long-lasting fun. Helps develop fine motor skills and spatial reasoning. Great for solo or collaborative train play.",
     "pictureURL": "https://i.ibb.co.com/0yCH0kfS/Massive-Wooden-Train-Lot-Thomas-Friends-Melissa-Doug-Brio-Track-160-Pc.jpg",
     "subCategory": "Vehicles",
-    "category_id": 3
+    "category_id": 4
   },
   {
     "toyId": 27,
@@ -348,7 +352,7 @@
     "description": "Magnetic tiles that allow kids to build 3D structures and explore STEM concepts. Encourages creativity, problem-solving, and spatial awareness. Durable and safe magnetic pieces for repeated play. Great for collaborative building and group learning. Compatible with other Magformers sets for expanded creativity. Inspires engineering skills and imagination.",
     "pictureURL": "https://i.ibb.co.com/XfZTQptL/171466a4-bb91-4602-8e9f-22e082fbf74d.jpg",
     "subCategory": "Building Blocks",
-    "category_id": 1
+    "category_id": 2
   },
   {
     "toyId": 28,
@@ -361,7 +365,7 @@
     "description": "Design and race your own Hot Wheels tracks with loops and jumps. Encourages creative problem-solving and planning. Compatible with other Hot Wheels cars and track sets. Durable and kid-friendly for extended play. Perfect for solo or competitive racing. Inspires imaginative and active play sessions.",
     "pictureURL": "https://i.ibb.co.com/R4Gxk19G/Pista-Hot-Wheels-Track-Builder-Ataque-Do-Tubar-o-Shopee-Brasil-1.jpg",
     "subCategory": "Vehicles",
-    "category_id": 3
+    "category_id": 4
   },
   {
     "toyId": 29,
@@ -374,7 +378,8 @@
     "description": "Disney Princess castle with figurines for magical imaginative play. Includes multiple rooms, towers, and accessories. Encourages storytelling and role-playing. Safe and durable for long-lasting fun. Perfect for solo play or with friends. Sparks creativity and imaginative adventures in a fairytale setting.",
     "pictureURL": "https://i.ibb.co.com/GvM0Pfwy/41055-Cinderella-s-Romantic-Castle.jpg",
     "subCategory": "Dolls",
-    "category_id": 4
+    "category_id": 5,
+     "popularity": "yes"
   },
   {
     "toyId": 30,
@@ -387,7 +392,7 @@
     "description": "Interactive learning system for kids combining physical play pieces with digital gameplay. Encourages problem-solving, creativity, and critical thinking. Includes multiple educational games for math, spelling, and logic. Promotes hands-on learning and engagement. Durable and kid-friendly design for long-lasting use. Ideal for early learners and STEM exploration.",
     "pictureURL": "https://i.ibb.co/NngDDvtL/Osmo-Toys-Osmo-Little-Genius-Starter-Kit-For-Fire-Tablet-Early-Math-Adventure-New-Color-White-Size-O.jpg",
     "subCategory": "Educational Toys",
-    "category_id": 10
+    "category_id": 11
   },
   {
     "toyId": 31,
@@ -400,7 +405,7 @@
     "description": "A colorful set of bricks to enhance creativity and problem-solving skills. Kids can build houses, vehicles, and imaginative structures. Encourages fine motor skills and spatial awareness. Compatible with other building sets for expanded play. Durable and safe for repeated use. Perfect for solo or group building fun.",
     "pictureURL": "https://i.ibb.co.com/Hf5GM0hB/Play-Doh-Little-Chef-Starter-Set.jpg",
     "subCategory": "Building Blocks",
-    "category_id": 1
+    "category_id": 2
   },
   {
     "toyId": 32,
@@ -413,7 +418,7 @@
     "description": "Includes markers, paints, and crayons for creative fun. Encourages color recognition and artistic expression. Helps develop hand-eye coordination and fine motor skills. Perfect for school projects or home activities. Suitable for kids of all ages. Inspires imagination and storytelling through art.",
     "pictureURL": "https://i.ibb.co.com/jv9Z3PLv/Crayola-Crayons-Set-of-96.jpg",
     "subCategory": "Arts & Crafts",
-    "category_id": 2
+    "category_id": 3
   },
   {
     "toyId": 33,
@@ -426,7 +431,7 @@
     "description": "Complete set for painting, crafting, and drawing projects. Includes various tools and materials for endless creativity. Encourages problem-solving and artistic expression. Safe, non-toxic materials for young artists. Helps develop focus, coordination, and imagination. Great for solo play or group crafting sessions.",
     "pictureURL": "https://i.ibb.co.com/XfyLFtJX/Fisher-Price-Music-Bundle.jpg",
     "subCategory": "Arts & Crafts",
-    "category_id": 2
+    "category_id": 3
   },
   {
     "toyId": 34,
@@ -436,10 +441,10 @@
     "price": 19.99,
     "rating": 4.6,
     "availableQuantity": 100,
-    "description": "A variety of craft materials for kids to explore their creativity. Encourages hands-on learning and imagination. Perfect for painting, sculpting, and DIY projects. Helps improve fine motor skills and problem-solving. Safe and durable for extended use. Great for solo play or group activities.",
+    "description": "A variety of craft materials for kids to explore their creativity. Encourages hands-on learning and imagination. Perfect for painting, sculpting, and DIY projects. Helps improve fine motor skills and problem-solving. Safe and durable for extended use. Great for solo play or group activities.",    
     "pictureURL": "https://i.ibb.co.com/jv9Z3PLv/Crayola-Crayons-Set-of-96.jpg",
     "subCategory": "Arts & Crafts",
-    "category_id": 2
+    "category_id": 3
   },
   {
     "toyId": 35,
@@ -452,7 +457,8 @@
     "description": "Clay modeling set for fun and learning. Includes multiple colors for imaginative creations. Encourages fine motor skills and creativity. Perfect for solo or collaborative play. Safe, non-toxic, and durable for repeated use. Inspires problem-solving and artistic expression in kids.",
     "pictureURL": "https://i.ibb.co.com/Hf5GM0hB/Play-Doh-Little-Chef-Starter-Set.jpg",
     "subCategory": "Arts & Crafts",
-    "category_id": 2
+    "category_id": 3,
+    "popularity" : "yes"
   },
   {
     "toyId": 36,
@@ -465,7 +471,7 @@
     "description": "Set of miniature racing cars with tracks. Encourages competitive and imaginative play. Develops hand-eye coordination and fine motor skills. Durable and safe for extended use. Compatible with other car sets for expanded play. Perfect for solo play or racing with friends.",
     "pictureURL": "https://i.ibb.co.com/gZcCyNJw/a7ee404b-388e-4c69-84f7-8a093be90ec4.jpg",
     "subCategory": "Vehicles",
-    "category_id": 3
+    "category_id": 4
   },
   {
     "toyId": 37,
@@ -478,7 +484,7 @@
     "description": "Barbie dolls with various outfits and accessories. Encourages imaginative storytelling and role-play. Helps develop fine motor skills and creativity. Perfect for solo or group play. Durable and safe for long-term fun. Compatible with other Barbie sets for expanded play.",
     "pictureURL": "https://i.ibb.co.com/nsKg598h/Barbie-Dreamhouse-Adventures-Series.jpg",
     "subCategory": "Dolls",
-    "category_id": 4
+    "category_id": 5
   },
   {
     "toyId": 38,
@@ -488,10 +494,10 @@
     "price": 39.99,
     "rating": 4.7,
     "availableQuantity": 80,
-    "description": "Adventure-themed Barbie doll with accessories for imaginative play. Encourages storytelling and role-playing skills. Perfect for solo play or group adventures. Durable and safe for children. Helps develop creativity and social skills. Includes themed outfits and accessories for immersive fun.",
+    "description": "Adventure-themed Barbie doll with accessories for imaginative play. Encourages storytelling and role-playing skills. Perfect for solo play or group adventures. Durable and safe for children. Helps develop creativity and social skills. Includes themed outfits and accessories for immersive fun.",   
     "pictureURL": "https://i.ibb.co.com/DHtwK7Np/LOL-Surprise-Dolls.jpg",
     "subCategory": "Dolls",
-    "category_id": 4
+    "category_id": 5
   },
   {
     "toyId": 39,
@@ -504,7 +510,7 @@
     "description": "Collectible LOL dolls with surprise accessories. Each doll features unique outfits and items. Promotes imaginative play and storytelling. Develops fine motor skills while unwrapping surprises. Great for solo or group play. Ideal for collectors and kids alike.",
     "pictureURL": "https://i.ibb.co.com/DHtwK7Np/LOL-Surprise-Dolls.jpg",
     "subCategory": "Dolls",
-    "category_id": 4
+    "category_id": 5
   },
   {
     "toyId": 40,
@@ -517,7 +523,7 @@
     "description": "Disney princess dolls with beautiful outfits and accessories. Encourages imaginative play and storytelling. Helps develop fine motor skills and social interaction. Durable and safe for repeated use. Perfect for solo play or with friends. Includes characters from popular Disney movies.",
     "pictureURL": "https://i.ibb.co.com/GvM0Pfwy/41055-Cinderella-s-Romantic-Castle.jpg",
     "subCategory": "Dolls",
-    "category_id": 11
+    "category_id": 12
   },
   {
     "toyId": 41,
@@ -530,7 +536,7 @@
     "description": "Barbie's stylish convertible car for fun adventures around town. Features detailed interior and opening doors. Encourages imaginative play and storytelling. Safe and durable for long-term use. Compatible with Barbie dolls and accessories. Perfect for solo or group play.",
     "pictureURL": "https://i.ibb.co.com/qMp0K4h4/Barbie-Gift-Set-with-Convertible-Car-Pool-Barbie-Doll-and-Ken-Doll-in-Swimwear.jpg",
     "subCategory": "Dolls",
-    "category_id": 11
+    "category_id": 12
   },
   {
     "toyId": 42,
@@ -543,7 +549,7 @@
     "description": "Set of dolls for imaginative storytelling and roleplay. Includes multiple princess dolls and outfits. Encourages creativity and social interaction. Safe and durable for repeated play. Great for solo or group adventures. Perfect for developing imaginative and storytelling skills.",
     "pictureURL": "https://i.ibb.co.com/nsKg598h/Barbie-Dreamhouse-Adventures-Series.jpg",
     "subCategory": "Dolls",
-    "category_id": 4
+    "category_id": 5
   },
   {
     "toyId": 43,
@@ -556,7 +562,7 @@
     "description": "Interactive baby gym with hanging toys and lights to stimulate development and play. Encourages sensory exploration and motor skills. Promotes tummy time and hand-eye coordination. Durable and safe for infants. Perfect for early developmental activities. Helps babies explore colors, shapes, and sounds.",
     "pictureURL": "https://i.ibb.co.com/XxKTstFV/Fisher-Price-Deluxe-Kick-n-Play-Piano-Gym.jpg",
     "subCategory": "Infant Toys",
-    "category_id": 9
+    "category_id": 10
   },
   {
     "toyId": 44,
@@ -566,10 +572,10 @@
     "price": 24.99,
     "rating": 4.6,
     "availableQuantity": 100,
-    "description": "Interactive musical toys that stimulate hearing, rhythm, and play for infants. Encourages sensory development and motor skills. Features lights and sounds for engaging play. Durable and safe for everyday use. Perfect for solo or group play. Helps develop early learning and auditory skills.",
+    "description": "Interactive musical toys that stimulate hearing, rhythm, and play for infants. Encourages sensory development and motor skills. Features lights and sounds for engaging play. Durable and safe for everyday use. Perfect for solo or group play. Helps develop early learning and auditory skills.",      
     "pictureURL": "https://i.ibb.co.com/XfyLFtJX/Fisher-Price-Music-Bundle.jpg",
     "subCategory": "Infant Toys",
-    "category_id": 11
+    "category_id": 12
   },
   {
     "toyId": 45,
@@ -582,7 +588,7 @@
     "description": "Little People playset with figures and vehicles for imaginative play. Encourages storytelling and role-play skills. Helps develop social interaction and coordination. Safe and durable for repeated play. Includes fun characters and accessories for creative scenarios. Perfect for solo or group play.",
     "pictureURL": "https://i.ibb.co.com/jX5SW1h/Fisher-Price-Fisher-Price-Little-People-Big-ABC-Animal-Train.jpg",
     "subCategory": "Infant Toys",
-    "category_id": 5
+    "category_id": 6
   },
   {
     "toyId": 46,
@@ -595,7 +601,7 @@
     "description": "Educational toys for toddlers to learn letters, numbers, and sounds. Encourages early literacy and numeracy skills. Interactive and engaging for hands-on learning. Helps develop cognitive and motor skills. Safe and durable for everyday use. Perfect for solo or group play sessions.",
     "pictureURL": "https://i.ibb.co.com/Z11JnHvR/Leap-Frog-Letter-Factory-Apple-TV.jpg",
     "subCategory": "Infant Toys",
-    "category_id": 5
+    "category_id": 6
   },
   {
     "toyId": 47,
@@ -608,7 +614,7 @@
     "description": "Set of developmental toys for infants and toddlers. Encourages sensory exploration, coordination, and early learning. Safe, soft, and colorful pieces for engaging play. Helps stimulate imagination and motor skills. Durable and easy to clean. Perfect for home or daycare environments.",
     "pictureURL": "https://i.ibb.co.com/XxKTstFV/Fisher-Price-Deluxe-Kick-n-Play-Piano-Gym.jpg",
     "subCategory": "Infant Toys",
-    "category_id": 5
+    "category_id": 6
   },
   {
     "toyId": 48,
@@ -621,7 +627,7 @@
     "description": "Soft and colorful sensory toys for babies to explore textures and shapes. Encourages tactile exploration and fine motor development. Helps stimulate visual and auditory senses. Safe and lightweight for infant play. Ideal for tummy time and grasping activities. Enhances early cognitive and sensory skills.",
     "pictureURL": "https://i.ibb.co.com/XfyLFtJX/Fisher-Price-Music-Bundle.jpg",
     "subCategory": "Infant Toys",
-    "category_id": 5
+    "category_id": 6
   },
   {
     "toyId": 49,
@@ -634,7 +640,7 @@
     "description": "High-powered Nerf blaster for outdoor fun. Encourages active play and coordination. Features safe foam darts for competitive battles. Durable and easy to handle for kids. Perfect for group play and backyard games. Boosts hand-eye coordination and social interaction.",
     "pictureURL": "https://i.ibb.co.com/VcWDcZSJ/Nerf-Rival-Vision-XXII-800-Blaster-Most-Accurate-Rival-System-Adjustable-Sight-Integrated-Magazine-8.jpg",
     "subCategory": "Outdoor Toys",
-    "category_id": 6
+    "category_id": 7
   },
   {
     "toyId": 50,
@@ -645,9 +651,9 @@
     "rating": 4.5,
     "availableQuantity": 80,
     "description": "Outdoor water guns for summer fun. Encourages active play and teamwork. Safe and lightweight for children to handle. Perfect for outdoor parties and beach trips. Helps develop hand-eye coordination. Durable materials for repeated fun in water activities.",
-    "pictureURL": "https://i.ibb.co.com/35GtgC6n/Nerf-Elite-2-0-Commander-RD-6-Dart-Blaster-36.jpg",
+    "pictureURL": "https://i.ibb.co.com/35GtgC6n/Nerf-Elite-2-0-Commander-RD-6-Dart-Blaster-36.jpg",      
     "subCategory": "Outdoor Toys",
-    "category_id": 6
+    "category_id": 7
   },
   {
     "toyId": 51,
@@ -658,9 +664,9 @@
     "rating": 4.4,
     "availableQuantity": 60,
     "description": "Soccer balls for kids to play outdoors. Encourages teamwork and physical activity. Durable and easy to handle for children. Helps improve coordination and motor skills. Perfect for backyard or playground games. Suitable for children of all skill levels.",
-    "pictureURL": "https://i.ibb.co.com/35GtgC6n/Nerf-Elite-2-0-Commander-RD-6-Dart-Blaster-36.jpg",
+    "pictureURL": "https://i.ibb.co.com/35GtgC6n/Nerf-Elite-2-0-Commander-RD-6-Dart-Blaster-36.jpg",      
     "subCategory": "Outdoor Toys",
-    "category_id": 6
+    "category_id": 7
   },
   {
     "toyId": 52,
@@ -673,7 +679,8 @@
     "description": "Classic frisbee for outdoor play and exercise. Promotes active and social play. Lightweight and easy to throw for kids. Durable material ensures long-lasting fun. Great for parks, beaches, and backyards. Enhances hand-eye coordination and timing.",
     "pictureURL": "https://i.ibb.co.com/VcWDcZSJ/Nerf-Rival-Vision-XXII-800-Blaster-Most-Accurate-Rival-System-Adjustable-Sight-Integrated-Magazine-8.jpg",
     "subCategory": "Outdoor Toys",
-    "category_id": 6
+    "category_id": 7,
+     "popularity": "yes"
   },
   {
     "toyId": 53,
@@ -684,9 +691,9 @@
     "rating": 4.3,
     "availableQuantity": 150,
     "description": "Fun jump ropes to keep kids active outdoors. Encourages cardiovascular exercise and coordination. Lightweight and adjustable for children of all ages. Promotes social play and friendly competitions. Durable and safe for daily use. Perfect for schoolyards and playgrounds.",
-    "pictureURL": "https://i.ibb.co.com/35GtgC6n/Nerf-Elite-2-0-Commander-RD-6-Dart-Blaster-36.jpg",
+    "pictureURL": "https://i.ibb.co.com/35GtgC6n/Nerf-Elite-2-0-Commander-RD-6-Dart-Blaster-36.jpg",      
     "subCategory": "Outdoor Toys",
-    "category_id": 9
+    "category_id": 10
   },
   {
     "toyId": 54,
@@ -699,10 +706,9 @@
     "description": "Set of outdoor sports toys for fun activities. Encourages teamwork and physical fitness. Includes a variety of toys for soccer, throwing, and active play. Durable and safe for children. Ideal for backyard or playground fun. Helps develop coordination and social skills.",
     "pictureURL": "https://i.ibb.co.com/VcWDcZSJ/Nerf-Rival-Vision-XXII-800-Blaster-Most-Accurate-Rival-System-Adjustable-Sight-Integrated-Magazine-8.jpg",
     "subCategory": "Outdoor Toys",
-    "category_id": 9
+    "category_id": 10
   },
-
-   {
+  {
     "toyId": 55,
     "toyName": "Transformers Deluxe Figure",
     "sellerName": "Action Toys",
@@ -713,7 +719,7 @@
     "description": "Transformers action figure with vehicle mode. Encourages imaginative play and storytelling. Durable design for repeated transformations. Helps develop fine motor skills and hand-eye coordination. Perfect for solo or group play. Includes collectible details for fans of the series.",
     "pictureURL": "https://i.ibb.co.com/k6v5Wqqb/AULDEY-AAE-Transformers-Blind-Box-Movable-Figure-Detailed-Paint-Kids-Toy-Nostalgia-Accessory.jpg",
     "subCategory": "Action Figures",
-    "category_id": 7
+    "category_id": 8
   },
   {
     "toyId": 56,
@@ -726,7 +732,7 @@
     "description": "Action figure robot for battles and adventure. Encourages creative storytelling and roleplay. Features detailed design and movable parts. Durable and safe for children. Enhances imaginative play and coordination. Suitable for collectors and kids alike.",
     "pictureURL": "https://i.ibb.co.com/k6v5Wqqb/AULDEY-AAE-Transformers-Blind-Box-Movable-Figure-Detailed-Paint-Kids-Toy-Nostalgia-Accessory.jpg",
     "subCategory": "Action Figures",
-    "category_id": 7
+    "category_id": 8
   },
   {
     "toyId": 57,
@@ -737,9 +743,10 @@
     "rating": 4.6,
     "availableQuantity": 80,
     "description": "Superhero figures for imaginative action play. Encourages storytelling, coordination, and creative thinking. Durable and child-safe design. Includes multiple figures with unique powers. Perfect for solo or group adventures. Enhances problem-solving and social skills.",
-    "pictureURL": "https://i.ibb.co.com/35GtgC6n/Nerf-Elite-2-0-Commander-RD-6-Dart-Blaster-36.jpg",
+    "pictureURL": "https://i.ibb.co.com/35GtgC6n/Nerf-Elite-2-0-Commander-RD-6-Dart-Blaster-36.jpg",      
     "subCategory": "Action Figures",
-    "category_id": 7
+    "category_id": 8,
+     "popularity": "yes"
   },
   {
     "toyId": 58,
@@ -752,7 +759,7 @@
     "description": "Robot action figures for epic battles. Encourages strategy, creativity, and roleplay. Durable and safe materials for kids. Includes multiple robots with unique abilities. Helps improve fine motor skills and imaginative thinking. Perfect for collections and playtime challenges.",
     "pictureURL": "https://i.ibb.co.com/k6v5Wqqb/AULDEY-AAE-Transformers-Blind-Box-Movable-Figure-Detailed-Paint-Kids-Toy-Nostalgia-Accessory.jpg",
     "subCategory": "Action Figures",
-    "category_id": 7
+    "category_id": 8
   },
   {
     "toyId": 59,
@@ -763,9 +770,9 @@
     "rating": 4.5,
     "availableQuantity": 90,
     "description": "Action figure for imaginative story play. Features fantasy-themed design with detailed accessories. Encourages creativity, roleplay, and problem-solving. Durable and child-safe. Suitable for solo or collaborative adventures. Perfect addition to any action figure collection.",
-    "pictureURL": "https://i.ibb.co.com/35GtgC6n/Nerf-Elite-2-0-Commander-RD-6-Dart-Blaster-36.jpg",
+    "pictureURL": "https://i.ibb.co.com/35GtgC6n/Nerf-Elite-2-0-Commander-RD-6-Dart-Blaster-36.jpg",      
     "subCategory": "Action Figures",
-    "category_id": 10
+    "category_id": 11
   },
   {
     "toyId": 60,
@@ -778,7 +785,7 @@
     "description": "Robot action figures for creative adventures. Promotes imaginative play and storytelling. Durable and safe design for repeated use. Includes multiple robot characters with different abilities. Enhances motor skills and social interaction. Perfect for solo play or cooperative missions.",
     "pictureURL": "https://i.ibb.co.com/k6v5Wqqb/AULDEY-AAE-Transformers-Blind-Box-Movable-Figure-Detailed-Paint-Kids-Toy-Nostalgia-Accessory.jpg",
     "subCategory": "Action Figures",
-    "category_id": 10
+    "category_id": 11
   },
   {
     "toyId": 61,
@@ -791,7 +798,7 @@
     "description": "Wooden puzzles to improve problem-solving skills. Encourages spatial reasoning and critical thinking. Safe and durable for repeated play. Bright, colorful designs engage children. Helps develop hand-eye coordination. Perfect for solo play or cooperative learning.",
     "pictureURL": "https://i.ibb.co.com/kg396tVr/Melissa-And-Doug-Wooden-Farm-Play-Set-And-Separate-Puzzle.jpg",
     "subCategory": "Puzzles",
-    "category_id": 8
+    "category_id": 9
   },
   {
     "toyId": 62,
@@ -804,7 +811,7 @@
     "description": "Challenging 1000-piece puzzle for mind stimulation. Enhances concentration, patience, and problem-solving skills. Beautifully detailed image for assembly satisfaction. Durable cardboard pieces for repeated use. Great for solo or family activity. Perfect for older children and adults.",
     "pictureURL": "https://i.ibb.co.com/TBCZtwp1/Ravenburger-Games-Ravensburger-Library-1000-Piece-Puzzle-Buy-1-Get-1-Half-Price-Color-Brown-Cream-Si.jpg",
     "subCategory": "Puzzles",
-    "category_id": 8
+    "category_id": 9
   },
   {
     "toyId": 63,
@@ -817,7 +824,8 @@
     "description": "Set of 3 small puzzles for kids. Encourages problem-solving, logic, and fine motor skills. Colorful and engaging designs. Safe, durable, and lightweight pieces. Perfect for on-the-go play or quiet indoor activity. Suitable for children aged 4 and above.",
     "pictureURL": "https://i.ibb.co.com/kg396tVr/Melissa-And-Doug-Wooden-Farm-Play-Set-And-Separate-Puzzle.jpg",
     "subCategory": "Puzzles",
-    "category_id": 8
+    "category_id": 9,
+    "popularity": "yes"
   },
   {
     "toyId": 64,
@@ -830,7 +838,7 @@
     "description": "Set of brain teasers to challenge kids. Encourages logical thinking, patience, and concentration. Durable and safe pieces for repeated use. Helps develop problem-solving and reasoning skills. Perfect for solo or group play. Suitable for older children seeking a fun mental challenge.",
     "pictureURL": "https://i.ibb.co.com/TBCZtwp1/Ravenburger-Games-Ravensburger-Library-1000-Piece-Puzzle-Buy-1-Get-1-Half-Price-Color-Brown-Cream-Si.jpg",
     "subCategory": "Puzzles",
-    "category_id": 8
+    "category_id": 9
   },
   {
     "toyId": 65,
@@ -843,7 +851,7 @@
     "description": "High-quality wooden puzzles for children. Encourages spatial awareness, critical thinking, and problem-solving. Durable, safe, and eco-friendly materials. Engaging colorful designs. Perfect for solo play or educational activity. Helps develop patience and focus.",
     "pictureURL": "https://i.ibb.co.com/kg396tVr/Melissa-And-Doug-Wooden-Farm-Play-Set-And-Separate-Puzzle.jpg",
     "subCategory": "Puzzles",
-    "category_id": 11
+    "category_id": 12
   },
   {
     "toyId": 66,
@@ -856,6 +864,6 @@
     "description": "Challenging puzzle set for older kids. Stimulates problem-solving, memory, and concentration. Durable pieces for repeated assembly. Engaging and colorful design. Suitable for solo play or family activity. Helps build patience, focus, and critical thinking skills.",
     "pictureURL": "https://i.ibb.co.com/TBCZtwp1/Ravenburger-Games-Ravensburger-Library-1000-Piece-Puzzle-Buy-1-Get-1-Half-Price-Color-Brown-Cream-Si.jpg",
     "subCategory": "Puzzles",
-    "category_id": 11
+    "category_id": 12
   }
 ]

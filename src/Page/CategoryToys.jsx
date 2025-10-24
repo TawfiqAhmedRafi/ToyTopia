@@ -11,7 +11,12 @@ const CategoryToys = () => {
     if (id == "0") {
       setCategoryToys(data);
       return;
-    } else {
+    } else if(id == "1"){
+      const filteredToys = data.filter((toys)=>toys.popularity=="yes");
+      setCategoryToys(filteredToys)
+      return
+    }
+    else {
       const filteredToys = data.filter((toys) => toys.category_id == id);
 
       setCategoryToys(filteredToys);
