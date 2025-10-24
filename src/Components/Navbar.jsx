@@ -1,7 +1,16 @@
-import React from "react";
+import React, { use } from "react";
 import { Link, NavLink } from "react-router";
 import logoImg from "../assets/logo.png";
+import { AuthContext } from "../Provider/AuthProvider";
 const Navbar = () => {
+  const { user , logOut } = use(AuthContext);
+  const handleLogOut=()=>{
+   logOut().then(() => {
+  alert("loggedOut")
+}).catch((error) => {
+  console.log(error)
+});
+  }
   return (
     <div className="navbar bg-base-100  px-5 md:px-8 ">
       <div className="navbar-start ">
@@ -27,13 +36,12 @@ const Navbar = () => {
             tabIndex="-1"
             className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow fredoka-font "
           >
-           <li>
-            <NavLink to="/">Home</NavLink>
-          </li>
-          <li>
-            <NavLink to="/profile">Profile</NavLink>
-          </li>
-
+            <li>
+              <NavLink to="/">Home</NavLink>
+            </li>
+            <li>
+              <NavLink to="/profile">Profile</NavLink>
+            </li>
           </ul>
         </div>
         <Link
@@ -59,37 +67,84 @@ const Navbar = () => {
       <div className="navbar-end">
         {/* Desktop Buttons */}
         <div className="hidden md:flex gap-5 fredoka-font">
+          {user ? <>
+          <img
+                src={user.photoURL} // Assuming user has photoURL
+                alt="User"
+                className="w-10 h-10 rounded-full"
+              />
+              <button
+                onClick={handleLogOut}
+                className="btn btn-primary outline-0 shadow-none"
+              >
+                Logout
+              </button>
+          </> : <>
           <NavLink
             to="/auth/login"
             className="btn btn-primary outline-0 shadow-none"
           >
             Login
-          </NavLink>
+          </NavLink> 
           <NavLink
             to="/auth/register"
             className="btn btn-primary outline-0 shadow-none"
           >
             Register
           </NavLink>
+          </>}
+          
+          
         </div>
 
         {/* Mobile Dropdown */}
-        <div className="dropdown md:hidden fredoka-font">
-          <label tabIndex={0} className="btn btn-primary outline-0 shadow-none">
-            Menu
-          </label>
-          <ul
-            tabIndex={0}
-            className="dropdown-content menu p-1 shadow bg-base-100 rounded-box w-23 mt-2"
+      
+  <div className="dropdown md:hidden fredoka-font">
+  <label tabIndex={0} className="btn btn-primary outline-0 shadow-none">
+    Menu
+  </label>
+  <ul
+    tabIndex={0}
+    className="dropdown-content menu p-0 shadow bg-base-100 rounded-box mt-2 min-w-max"
+  >
+    {user ? (
+      <>
+        <li className="flex items-center gap-2 px-3 py-2">
+          <img
+            src={user.photoURL}
+            alt="User"
+            className="w-6 h-6 rounded-full"
+          />
+          <span className="text-sm">{user.photoURL || "User"}</span>
+        </li>
+        <li>
+          <button
+            onClick={handleLogOut}
+            className="btn btn-primary btn-sm w-full m-0 p-1 outline-0 shadow-none"
           >
-            <li>
-              <NavLink to="/auth/login">Login</NavLink>
-            </li>
-            <li>
-              <NavLink to="/auth/register">Register</NavLink>
-            </li>
-          </ul>
-        </div>
+            Logout
+          </button>
+        </li>
+      </>
+    ) : (
+      <>
+        <li>
+          <NavLink to="/auth/login" className="block px-3 py-2 text-sm">
+            Login
+          </NavLink>
+        </li>
+        <li>
+          <NavLink to="/auth/register" className="block px-3 py-2 text-sm">
+            Register
+          </NavLink>
+        </li>
+      </>
+    )}
+  </ul>
+</div>
+
+
+        
       </div>
     </div>
   );

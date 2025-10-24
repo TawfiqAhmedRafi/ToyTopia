@@ -1,23 +1,62 @@
-import React from "react";
+import React, { use, useState } from "react";
 import Footer from "../Components/Footer";
 import Navbar from "../Components/Navbar";
 import { Link } from "react-router";
 import { FcGoogle } from "react-icons/fc";
+import { AuthContext } from "../Provider/AuthProvider";
 
 const Register = () => {
+    const {createUser,setUser} = use(AuthContext)
+    const [passwordError, setPasswordError] = useState("");
+  const handleSubmit = (e) => {
+    e.preventDefault();
+
+    const form = e.target;
+    const name = form.name.value;
+    const photo = form.photo.value;
+    const email = form.email.value;
+    const password = form.password.value;
+    const uppercasePattern = /[A-Z]/;
+    const lowercasePattern = /[a-z]/;
+
+    if (password.length < 6) {
+      setPasswordError("Password must be at least 6 characters long.");
+      return;
+    }
+
+    if (!uppercasePattern.test(password)) {
+      setPasswordError("Password must contain at least one uppercase letter.");
+      return;
+    }
+
+    if (!lowercasePattern.test(password)) {
+      setPasswordError("Password must contain at least one lowercase letter.");
+      return;
+    }
+    console.log({ email, password, name, photo });
+    createUser(email,password)
+    .then((res)=>{
+        const user = res.user
+        setUser(user)
+    })
+    .catch((error)=>{
+        const errorMessage = error.message;
+        alert(errorMessage)
+    })
+  };
   return (
     <div>
       <header>
         <Navbar></Navbar>
       </header>
       <main>
-        <div className="hero bg-base-200 min-h-screen">
+        <div className=" hero bg-base-100 min-h-screen">
           <div className="hero-content flex-col lg:flex-row-reverse">
             <div className="card bg-base-100 w-full max-w-sm shrink-0 shadow-2xl py-5">
               <h2 className="text-2xl font-semibold text-center">
                 Register your account{" "}
               </h2>
-              <div className="card-body">
+              <form onSubmit={handleSubmit} className="card-body">
                 <fieldset className="fieldset">
                   {/* name */}
                   <label className="label">Name</label>
@@ -56,8 +95,13 @@ const Register = () => {
                     placeholder="Password"
                     required
                   />
+                  {passwordError && (
+                    <p className="text-accent text-sm mt-1">{passwordError}</p>
+                  )}
 
-                  <button className="btn btn-neutral mt-4">Login</button>
+                  <button type="submit" className="btn btn-primary mt-4">
+                    Register
+                  </button>
                 </fieldset>
 
                 <button className="btn btn-secondary btn-outline w-full ">
@@ -69,7 +113,7 @@ const Register = () => {
                     Login
                   </Link>{" "}
                 </p>
-              </div>
+              </form>
             </div>
           </div>
         </div>
