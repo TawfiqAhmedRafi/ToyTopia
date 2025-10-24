@@ -7,51 +7,52 @@ import ToyDetails from "../Page/ToyDetails";
 import Login from "../Page/Login";
 import Register from "../Page/Register";
 import AuthLayout from "../Layouts/AuthLayout";
+import PrivateRoute from "../Provider/PrivateRoute";
 
 const router = createBrowserRouter([
   {
     path: "/",
     element: <HomeLayout></HomeLayout>,
-    children:[
-        {
-        path : "",
-        element : <Home></Home>
-        },
-        {
-            path : "/category/:id",
-            element :<CategoryToys></CategoryToys>,
-            loader: ()=> fetch("/toys.json"),
-            hydrateFallbackElement : <Loading></Loading>
-        }
-    ]
+    children: [
+      {
+        path: "",
+        element: <Home></Home>,
+      },
+      {
+        path: "/category/:id",
+        element: <CategoryToys></CategoryToys>,
+        loader: () => fetch("/toys.json"),
+        hydrateFallbackElement: <Loading></Loading>,
+      },
+    ],
   },
   {
     path: "/toy-details/:id",
-    element : <ToyDetails></ToyDetails>,
-    loader : ()=>fetch("/toys.json"),
-     hydrateFallbackElement : <Loading></Loading>
-
+    element: (
+      <PrivateRoute>
+        <ToyDetails></ToyDetails>
+      </PrivateRoute>
+    ),
+    loader: () => fetch("/toys.json"),
+    hydrateFallbackElement: <Loading></Loading>,
   },
   {
-    path : "/auth",
-    element : <AuthLayout></AuthLayout>,
-    children :[
-        {
-            path : "/auth/login",
-            element : <Login></Login>
-        },
-        {
-            path : "/auth/register",
-            element :<Register></Register>
-        },
-      
-    ]
+    path: "/auth",
+    element: <AuthLayout></AuthLayout>,
+    children: [
+      {
+        path: "/auth/login",
+        element: <Login></Login>,
+      },
+      {
+        path: "/auth/register",
+        element: <Register></Register>,
+      },
+    ],
   },
   {
-    path : "/profile",
-    element : <h2>my profile</h2>
-  }
-
-  
+    path: "/profile",
+    element: <h2>my profile</h2>,
+  },
 ]);
-export default router
+export default router;

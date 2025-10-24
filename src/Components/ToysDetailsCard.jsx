@@ -4,7 +4,7 @@ import { FaBangladeshiTakaSign } from "react-icons/fa6";
 import { Link } from "react-router";
 
 const ToysDetailsCard = ({ toys }) => {
-    console.log(toys)
+    
   return (
     <div className="card lg:card-side bg-base-100 shadow-sm p-5 rounded-xl ">
       <figure className="md:w-[400px] shrink-0">

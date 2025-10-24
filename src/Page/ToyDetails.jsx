@@ -14,7 +14,7 @@ const ToyDetails = () => {
         const toyDetails = data.find(singleToy=>singleToy.toyId==id);
 
         setToys(toyDetails)
-        console.log(toyDetails)
+        
     },[data,id])
     
     return (
