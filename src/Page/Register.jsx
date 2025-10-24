@@ -1,13 +1,14 @@
 import React, { use, useState } from "react";
 import Footer from "../Components/Footer";
 import Navbar from "../Components/Navbar";
-import { Link } from "react-router";
+import { Link, useNavigate } from "react-router";
 import { FcGoogle } from "react-icons/fc";
 import { AuthContext } from "../Provider/AuthProvider";
 
 const Register = () => {
-    const {createUser,setUser} = use(AuthContext)
-    const [passwordError, setPasswordError] = useState("");
+  const { createUser, setUser, updateUser } = use(AuthContext);
+  const [passwordError, setPasswordError] = useState("");
+  const navigate = useNavigate();
   const handleSubmit = (e) => {
     e.preventDefault();
 
@@ -34,15 +35,21 @@ const Register = () => {
       return;
     }
     console.log({ email, password, name, photo });
-    createUser(email,password)
-    .then((res)=>{
-        const user = res.user
-        setUser(user)
-    })
-    .catch((error)=>{
+    createUser(email, password)
+      .then((res) => {
+        const user = res.user;
+        updateUser({ displayName: name, photoURL: photo })
+          .then(() => {
+            setUser({ ...user, displayName: name, photoURL: photo });
+            navigate("/");
+          })
+          .catch((error) => console.log(error));
+        setUser(user);
+      })
+      .catch((error) => {
         const errorMessage = error.message;
-        alert(errorMessage)
-    })
+        alert(errorMessage);
+      });
   };
   return (
     <div>

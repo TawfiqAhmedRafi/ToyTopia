@@ -8,6 +8,9 @@ import Login from "../Page/Login";
 import Register from "../Page/Register";
 import AuthLayout from "../Layouts/AuthLayout";
 import PrivateRoute from "../Provider/PrivateRoute";
+import Profile from "../Page/Profile";
+
+import ErrorPage from "../Page/ErrorPage";
 
 const router = createBrowserRouter([
   {
@@ -52,7 +55,15 @@ const router = createBrowserRouter([
   },
   {
     path: "/profile",
-    element: <h2>my profile</h2>,
+    element: (
+      <PrivateRoute>
+        <Profile></Profile>
+      </PrivateRoute>
+    ),
   },
+  {
+    path : "/*",
+    element : <ErrorPage></ErrorPage>
+  }
 ]);
 export default router;

@@ -37,7 +37,7 @@ const Navbar = () => {
             className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow fredoka-font "
           >
             <li>
-              <NavLink to="/">Home</NavLink>
+              <NavLink  to="/">Home</NavLink>
             </li>
             <li>
               <NavLink to="/profile">Profile</NavLink>
@@ -56,7 +56,7 @@ const Navbar = () => {
         <ul className=" menu menu-horizontal px-1 ">
           {" "}
           <li>
-            <NavLink to="/">Home</NavLink>
+            <NavLink  to="/">Home</NavLink>
           </li>
           <li>
             <NavLink to="/profile">Profile</NavLink>
@@ -65,11 +65,11 @@ const Navbar = () => {
       </div>
 
       <div className="navbar-end">
-        {/* Desktop Buttons */}
+        {/* laptop Buttons */}
         <div className="hidden md:flex gap-5 fredoka-font">
           {user ? <>
           <img
-                src={user.photoURL} // Assuming user has photoURL
+                src={user.photoURL} 
                 alt="User"
                 className="w-10 h-10 rounded-full"
               />
@@ -81,6 +81,7 @@ const Navbar = () => {
               </button>
           </> : <>
           <NavLink
+          
             to="/auth/login"
             className="btn btn-primary outline-0 shadow-none"
           >
@@ -113,9 +114,9 @@ const Navbar = () => {
           <img
             src={user.photoURL}
             alt="User"
-            className="w-6 h-6 rounded-full"
+            className="w-10 h-10 rounded-full"
           />
-          <span className="text-sm">{user.photoURL || "User"}</span>
+          
         </li>
         <li>
           <button
