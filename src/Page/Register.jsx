@@ -4,6 +4,7 @@ import Navbar from "../Components/Navbar";
 import { Link, useNavigate } from "react-router";
 import { FcGoogle } from "react-icons/fc";
 import { AuthContext } from "../Provider/AuthProvider";
+import { toast } from "react-toastify";
 
 const Register = () => {
   const { createUser, setUser, updateUser } = use(AuthContext);
@@ -48,7 +49,7 @@ const Register = () => {
       })
       .catch((error) => {
         const errorMessage = error.message;
-        alert(errorMessage);
+        toast(errorMessage);
       });
   };
   return (
@@ -112,7 +113,7 @@ const Register = () => {
                 </fieldset>
 
                 <button className="btn btn-secondary btn-outline w-full ">
-                  <FcGoogle size={24} /> Login with Google
+                  <FcGoogle size={24} /> Sign Up with Google
                 </button>
                 <p>
                   Already have an account?

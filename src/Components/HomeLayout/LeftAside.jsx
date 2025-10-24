@@ -1,10 +1,11 @@
 import React, { Suspense } from 'react';
 import Categories from './Categories';
+import Loading from '../../Page/Loading';
 
 const LeftAside = () => {
     return (
         <div>
-             <Suspense fallback={<span className="loading loading-dots  loading-xl"></span>
+             <Suspense fallback={<Loading></Loading>
 }>
                 <Categories></Categories>
             </Suspense>

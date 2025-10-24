@@ -1,10 +1,25 @@
-import React from "react";
+import React, { useState } from "react";
 import { FaStar } from "react-icons/fa";
 import { FaBangladeshiTakaSign } from "react-icons/fa6";
+import { MdOutlineCancel } from "react-icons/md";
 import { Link } from "react-router";
-
+import swal from 'sweetalert';
 const ToysDetailsCard = ({ toys }) => {
+    const [popup , setPopup]= useState(false);
+     const handleSubmit=(e)=>{
+    e.preventDefault();
+    
+      e.target.reset();
+      setPopup(false);
+      swal({
+  title: "Success!",
+  text: "Your form has been submitted successfully 🎉",
+  icon: "success",
+  button: "OK",
+});
+  }
   return (
+    <div className="relative">
     <div className="card lg:card-side bg-base-100 shadow-sm p-5 rounded-xl ">
       <figure className="md:w-[400px] shrink-0">
         <img
@@ -62,7 +77,8 @@ const ToysDetailsCard = ({ toys }) => {
           </div>
         </div>
         <div className="border-t border-dashed border-base-300"></div>
-        <div className="card-actions justify-end">
+        <div className="card-actions w-full flex justify-between mt-4">
+          <button onClick={()=>setPopup(true)} className="btn btn-primary">Try Now</button>
           <Link
             to={`/category/${toys.category_id}`}
             className="btn btn-secondary"
@@ -71,7 +87,76 @@ const ToysDetailsCard = ({ toys }) => {
           </Link>
         </div>
       </div>
-      
+    </div>
+{popup && (
+        <div className="absolute inset-0 flex items-center justify-center bg-black/40 z-20 rounded-2xl animate-fadeIn">
+          <div className="hero bg-transparent">
+            <div className="hero-content flex-col lg:flex-row-reverse w-full px-4">
+              <div className="card bg-base-100 w-full max-w-md shadow-2xl relative transform animate-slideUp rounded-2xl">
+                <form onSubmit={handleSubmit} className="card-body w-full">
+                  <h1 className="text-4xl text-accent font-bold text-center mb-3">
+                    Try now!
+                  </h1>
+                  <div className="absolute right-5 top-8">
+                    <MdOutlineCancel
+                      onClick={() => setPopup(false)}
+                      className="text-red-600 text-xl cursor-pointer hover:scale-110 transition-transform duration-200"
+                    />
+                  </div>
+
+                  <fieldset className="fieldset flex flex-col w-full">
+                    <label className="label">Email</label>
+                    <input
+                      type="email"
+                      className="input w-full"
+                      placeholder="Email"
+                      required
+                    />
+                    <label className="label">Password</label>
+                    <input
+                      type="password"
+                      className="input w-full"
+                      placeholder="Password"
+                      required
+                    />
+                  </fieldset>
+                  <button type="submit" className="btn btn-secondary mt-4 w-full">
+                    Submit
+                  </button>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
+
+        <style>
+        {`
+          @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+          }
+
+          @keyframes slideUp {
+            from {
+              opacity: 0;
+              transform: translateY(40px);
+            }
+            to {
+              opacity: 1;
+              transform: translateY(0);
+            }
+          }
+
+          .animate-fadeIn {
+            animation: fadeIn 0.3s ease-out forwards;
+          }
+
+          .animate-slideUp {
+            animation: slideUp 0.3s ease-out forwards;
+          }
+        `}
+      </style>
     </div>
   );
 };

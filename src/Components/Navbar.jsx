@@ -2,11 +2,20 @@ import React, { use } from "react";
 import { Link, NavLink } from "react-router";
 import logoImg from "../assets/logo.png";
 import { AuthContext } from "../Provider/AuthProvider";
+import { toast } from "react-toastify";
 const Navbar = () => {
   const { user , logOut } = use(AuthContext);
   const handleLogOut=()=>{
    logOut().then(() => {
-  alert("loggedOut")
+  toast.success("Logged out successfully!", {
+  position: "top-right",
+  autoClose: 2000, // 2 seconds
+  hideProgressBar: false,
+  closeOnClick: true,
+  pauseOnHover: true,
+  draggable: true,
+  progress: undefined,
+});
 }).catch((error) => {
   console.log(error)
 });

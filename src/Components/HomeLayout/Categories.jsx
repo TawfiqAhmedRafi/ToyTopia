@@ -10,12 +10,12 @@ const Categories = () => {
 
     <div>
       <h2 className="font-semibold text-center text-[16px]">Toy Categories ({categories.length})</h2>
-      <div className="grid grid-cols-3 md:grid-cols-1 mt-5 gap-3">
+      <div className="grid grid-cols-3 md:grid-cols-1 mt-5  gap-3">
         {categories.map((category) => (
           <NavLink
           
             key={category.categoryId}
-            className={"btn bg-base-100 border-0 font-medium text-[14px] hover:bg-base-200 "}
+            className={"btn bg-base-100 border-0 font-medium text-[14px] transition duration-300 hover:-translate-y-1 hover:shadow-xl  hover:bg-base-300 "}
            
             to={`/category/${category.categoryId}`}
           >
