@@ -79,14 +79,20 @@ const Navbar = () => {
       <div className="navbar-end">
         {/* laptop Buttons */}
         <div className="hidden md:flex gap-5 fredoka-font">
-          {loading ?  <span className="loading loading-bars text-primary loading-xl"></span> : user ? (
-           
+          {loading ? (
+            <span className="loading loading-bars text-primary loading-xl"></span>
+          ) : user ? (
             <>
-              <img
-                src={user.photoURL}
-                alt="User"
-                className="w-10 h-10 rounded-full"
-              />
+              <div
+                className="tooltip tooltip-bottom tooltip-secondary font-semibold fredoka-font "
+                data-tip={user.displayName}
+              >
+                <img
+                  src={user.photoURL}
+                  alt="User"
+                  className="w-10 h-10 rounded-full cursor-pointer"
+                />
+              </div>
               <button
                 onClick={handleLogOut}
                 className="btn btn-primary outline-0 shadow-none"
@@ -95,7 +101,6 @@ const Navbar = () => {
               </button>
             </>
           ) : (
-            
             <>
               <NavLink
                 to="/auth/login"
@@ -123,39 +128,44 @@ const Navbar = () => {
             tabIndex={0}
             className="dropdown-content menu p-0 shadow bg-base-100 rounded-box mt-2 min-w-max"
           >
-            {user ? (
+            {loading ? (
+              <span className="loading loading-bars text-primary loading-xl"></span>
+            ) : user ? (
               <>
-                <li className="flex items-center gap-2 px-3 py-2">
-                  <img
-                    src={user.photoURL}
-                    alt="User"
-                    className="w-10 h-10 rounded-full"
-                  />
-                </li>
-                <li>
+                {" "}
+                <div className="flex flex-col justify-center items-center gap-3">
+                  <div
+                    className="tooltip tooltip-left tooltip-secondary font-semibold fredoka-font "
+                    data-tip={user.displayName}
+                  >
+                    <img
+                      src={user.photoURL}
+                      alt="User"
+                      className="  w-10 h-10 rounded-full cursor-pointer "
+                    />
+                  </div>
                   <button
                     onClick={handleLogOut}
-                    className="btn btn-primary btn-sm w-full m-0 p-1 outline-0 shadow-none"
+                    className="btn m-0.5 btn-primary outline-0 shadow-none"
                   >
                     Logout
                   </button>
-                </li>
+                </div>
               </>
             ) : (
               <>
-                <li>
-                  <NavLink to="/auth/login" className="block px-3 py-2 text-sm">
-                    Login
-                  </NavLink>
-                </li>
-                <li>
-                  <NavLink
-                    to="/auth/register"
-                    className="block px-3 py-2 text-sm"
-                  >
-                    Register
-                  </NavLink>
-                </li>
+                <NavLink
+                  to="/auth/login"
+                  className="btn btn-primary outline-0 shadow-none"
+                >
+                  Login
+                </NavLink>
+                <NavLink
+                  to="/auth/register"
+                  className="btn btn-primary outline-0 shadow-none"
+                >
+                  Register
+                </NavLink>
               </>
             )}
           </ul>
