@@ -1,12 +1,15 @@
-import React, { use } from "react";
+import React, { use, useState } from "react";
 import Navbar from "../Components/Navbar";
 import Footer from "../Components/Footer";
-import { Link } from "react-router";
+import { Link, useLocation, useNavigate } from "react-router";
 import { FcGoogle } from "react-icons/fc";
 import { AuthContext } from "../Provider/AuthProvider";
 
 const Login = () => {
+    const [error , setError] = useState("")
     const {logIn} = use(AuthContext)
+    const location = useLocation();
+    const navigate = useNavigate();
   const handleLogIn = (e) => {
     e.preventDefault();
     const form = e.target;
@@ -15,8 +18,10 @@ const Login = () => {
     logIn(email,password).then((result)=>{
         const user = result.user;
         console.log(user)
+        navigate(`${location.state? location.state :"/"}`)
     }).catch(error=>{
-        console.log(error)
+        const errorMessage = error.message
+        setError(errorMessage)
     })
   };
   return (
@@ -40,6 +45,7 @@ const Login = () => {
                     type="email"
                     className="input"
                     placeholder="Email"
+                    required
                   />
                   {/* password */}
                   <label className="label">Password</label>
@@ -48,10 +54,12 @@ const Login = () => {
                     type="password"
                     className="input"
                     placeholder="Password"
+                    required
                   />
                   <div>
                     <a className="link link-hover">Forgot password?</a>
                   </div>
+                  {error && <p className="text-red-600 ">{error}</p>}
                   <button className="btn btn-primary mt-4">Login</button>
                 </fieldset>
                 <button type="submit" className="btn btn-secondary btn-outline w-full ">
