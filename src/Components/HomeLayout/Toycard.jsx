@@ -1,8 +1,12 @@
-import React from "react";
+import React, { use, useState } from "react";
 import { FaStar, FaCartPlus } from "react-icons/fa";
 import { Link } from "react-router";
+import { AuthContext } from "../../Provider/AuthProvider";
 
 const ToyCard = ({ toys }) => {
+  const {addToWishlist } = use(AuthContext);
+  const [added, setAdded] = useState(false); 
+
   const {
     toyId,
     toyName,
@@ -13,6 +17,12 @@ const ToyCard = ({ toys }) => {
     description,
     pictureURL,
   } = toys;
+  const handleCartClick = () => {
+    addToWishlist(toys);
+    setAdded(true); 
+  };
+
+  
   return (
     <div className=" card bg-base-100  shadow-md transition duration-300 hover:-translate-y-2 hover:shadow-xl rounded-xl overflow-hidden">
     
@@ -50,7 +60,10 @@ const ToyCard = ({ toys }) => {
           Price: <span className="text-accent">${price}</span>
         </p>
      <div className="flex gap-5 text-gray-600 ">
-          <FaCartPlus className="text-accent" />
+            <FaCartPlus
+        className={`cursor-pointer ${added? "text-gray-400":"text-accent"}`}
+        onClick={handleCartClick}
+      />
         </div>
         </div>
         

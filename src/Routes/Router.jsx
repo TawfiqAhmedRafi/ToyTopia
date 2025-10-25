@@ -12,6 +12,7 @@ import Profile from "../Page/Profile";
 
 import ErrorPage from "../Page/ErrorPage";
 import ForgetPass from "../Page/ForgetPass";
+import Wishlist from "../Page/Wishlist";
 
 const router = createBrowserRouter([
   {
@@ -65,6 +66,14 @@ const router = createBrowserRouter([
         <Profile></Profile>
       </PrivateRoute>
     ),
+  },
+  {
+    path : "/wishlist",
+    element :(
+      <PrivateRoute>
+        <Wishlist></Wishlist>
+      </PrivateRoute>
+    )
   },
   {
     path : "/*",

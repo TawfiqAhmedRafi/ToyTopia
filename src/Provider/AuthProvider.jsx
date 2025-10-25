@@ -19,8 +19,19 @@ const googleProvider = new GoogleAuthProvider();
 const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);
   const [loading, setLoading] = useState(true);
+  const [wishlist, setWishlist] = useState([]);
+
   console.log(user, loading);
 
+  //wishlist
+  const addToWishlist = (toy) => {
+    if (!wishlist.find((item) => item.toyId === toy.toyId)) {
+      setWishlist([...wishlist, toy]);
+    }
+  };
+  const removeFromWishlist = (toyId) => {
+    setWishlist(wishlist.filter((item) => item.toyId !== toyId));
+  };
   //   signUP
   const createUser = (email, password) => {
     setLoading(true);
@@ -71,7 +82,10 @@ const AuthProvider = ({ children }) => {
     setLoading,
     updateUser,
     googleSignIn,
-    passwordReset
+    passwordReset,
+    wishlist,
+    addToWishlist,
+    removeFromWishlist
   };
   return <AuthContext value={authData}>{children}</AuthContext>;
 };

@@ -54,6 +54,9 @@ const Navbar = () => {
             <li>
               <NavLink to="/profile">Profile</NavLink>
             </li>
+            <li>
+              <NavLink to="/wishlist">Wishlist</NavLink>
+            </li>
           </ul>
         </div>
         <Link
@@ -72,6 +75,9 @@ const Navbar = () => {
           </li>
           <li>
             <NavLink to="/profile">Profile</NavLink>
+          </li>
+          <li>
+            <NavLink to="/wishlist">Wishlist</NavLink>
           </li>
         </ul>
       </div>
