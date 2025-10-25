@@ -6,13 +6,13 @@ import { Link } from "react-router";
 import swal from "sweetalert";
 const Profile = () => {
   const { user, updateUser, setUser } = use(AuthContext);
-  console.log(user);
+  
   const handleUpdateSubmit = (e) => {
     e.preventDefault();
     const form = e.target;
     const name = form.name.value;
     const photo = form.photo.value;
-    console.log(name, photo);
+   
     updateUser({ displayName: name, photoURL: photo })
       .then(() => {
         setUser({ ...user, displayName: name, photoURL: photo });

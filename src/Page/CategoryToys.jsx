@@ -21,7 +21,7 @@ const CategoryToys = () => {
       const filteredToys = data.filter((toys) => toys.category_id == id);
 
       setCategoryToys(filteredToys);
-      console.log(filteredToys)
+      
     }
   }, [data, id]);
 
@@ -41,4 +41,4 @@ const CategoryToys = () => {
 };
 
 export default CategoryToys;
-//console.log(data);
+

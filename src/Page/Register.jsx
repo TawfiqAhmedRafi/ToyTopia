@@ -37,7 +37,7 @@ const Register = () => {
       setPasswordError("Password must contain at least one lowercase letter.");
       return;
     }
-    console.log({ email, password, name, photo });
+   // console.log({ email, password, name, photo });
     createUser(email, password)
       .then((res) => {
         const user = res.user;
@@ -58,7 +58,7 @@ const Register = () => {
     return googleSignIn()
     .then((res)=>{
       const user = res.user;
-      console.log(user);
+      
       setUser(user);
        toast.success("Google sign-up successful!");
       navigate("/");

@@ -20,9 +20,8 @@ const Login = () => {
     const email = form.email.value;
     const password = form.password.value;
     logIn(email, password)
-      .then((result) => {
-        const user = result.user;
-        console.log(user);
+      .then(() => {
+       
         navigate(`${location.state ? location.state : "/"}`);
       })
       .catch((error) => {
@@ -32,9 +31,8 @@ const Login = () => {
   };
   const handleGoogle = () => {
     googleSignIn()
-      .then((result) => {
-        const user = result.user;
-        console.log(user);
+      .then(() => {
+       
         toast.success("Google sign-in successful!");
         navigate(`${location.state ? location.state : "/"}`);
       })
