@@ -11,6 +11,7 @@ import PrivateRoute from "../Provider/PrivateRoute";
 import Profile from "../Page/Profile";
 
 import ErrorPage from "../Page/ErrorPage";
+import ForgetPass from "../Page/ForgetPass";
 
 const router = createBrowserRouter([
   {
@@ -51,6 +52,10 @@ const router = createBrowserRouter([
         path: "/auth/register",
         element: <Register></Register>,
       },
+      {
+        path : "/auth/forgetpass",
+        element : <ForgetPass></ForgetPass>
+      }
     ],
   },
   {

@@ -5,38 +5,44 @@ import { Link, useLocation, useNavigate } from "react-router";
 import { FcGoogle } from "react-icons/fc";
 import { AuthContext } from "../Provider/AuthProvider";
 import { toast } from "react-toastify";
+import { FaEye, FaEyeSlash } from "react-icons/fa";
 
 const Login = () => {
-    const [error , setError] = useState("")
-    const {logIn , googleSignIn} = use(AuthContext)
-    const location = useLocation();
-    const navigate = useNavigate();
+  const [error, setError] = useState("");
+  const [showPassword, setShowPassword] = useState(false);
+  const { logIn, googleSignIn } = use(AuthContext);
+  const [email, setEmail] = useState("");
+  const location = useLocation();
+  const navigate = useNavigate();
   const handleLogIn = (e) => {
     e.preventDefault();
     const form = e.target;
-    const email= form.email.value;
+    const email = form.email.value;
     const password = form.password.value;
-    logIn(email,password).then((result)=>{
+    logIn(email, password)
+      .then((result) => {
         const user = result.user;
-        console.log(user)
-        navigate(`${location.state? location.state :"/"}`)
-    }).catch(error=>{
-        const errorMessage = error.message
-        setError(errorMessage)
-    })
+        console.log(user);
+        navigate(`${location.state ? location.state : "/"}`);
+      })
+      .catch((error) => {
+        const errorMessage = error.message;
+        setError(errorMessage);
+      });
   };
-  const handleGoogle=()=>{
+  const handleGoogle = () => {
     googleSignIn()
-    .then((result)=>{
-      const user= result.user ;
-      console.log(user);
-      toast.success("Google sign-in successful!");
-      navigate(`${location.state? location.state :"/"}`)
-    }).catch((error)=>{
-       const errorMessage = error.message
-        setError(errorMessage)
-    })
-  }
+      .then((result) => {
+        const user = result.user;
+        console.log(user);
+        toast.success("Google sign-in successful!");
+        navigate(`${location.state ? location.state : "/"}`);
+      })
+      .catch((error) => {
+        const errorMessage = error.message;
+        setError(errorMessage);
+      });
+  };
   return (
     <div className="bg-base-100 min-h-screen">
       <header>
@@ -56,26 +62,46 @@ const Login = () => {
                   <input
                     name="email"
                     type="email"
+                    value={email}
+                    onChange={(e) => setEmail(e.target.value)}
                     className="input"
                     placeholder="Email"
                     required
                   />
                   {/* password */}
                   <label className="label">Password</label>
-                  <input
-                    name="password"
-                    type="password"
-                    className="input"
-                    placeholder="Password"
-                    required
-                  />
+                  <div className="relative">
+                    <input
+                      name="password"
+                      type={showPassword ? "text" : "password"}
+                      className="input"
+                      placeholder="Password"
+                      required
+                    />
+                    <button
+                      onClick={() => setShowPassword(!showPassword)}
+                      type="button"
+                      className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-500 hover:text-primary focus:outline-none"
+                    >
+                      {showPassword ? (
+                        <FaEye></FaEye>
+                      ) : (
+                        <FaEyeSlash></FaEyeSlash>
+                      )}
+                    </button>
+                  </div>
                   <div>
-                    <a className="link link-hover">Forgot password?</a>
+                    <Link to="/auth/forgetpass" state={{ email }}>
+                      Forgot password?
+                    </Link>
                   </div>
                   {error && <p className="text-red-600 ">{error}</p>}
                   <button className="btn btn-primary mt-4">Login</button>
                 </fieldset>
-                <button onClick={handleGoogle} className="btn btn-secondary btn-outline w-full ">
+                <button
+                  onClick={handleGoogle}
+                  className="btn btn-secondary btn-outline w-full "
+                >
                   <FcGoogle size={24} /> Login with Google
                 </button>
                 <p>

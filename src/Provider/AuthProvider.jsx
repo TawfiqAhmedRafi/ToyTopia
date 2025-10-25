@@ -5,46 +5,52 @@ import {
   getAuth,
   GoogleAuthProvider,
   onAuthStateChanged,
+  sendPasswordResetEmail,
   signInWithEmailAndPassword,
   signInWithPopup,
   signOut,
   updateProfile,
 } from "firebase/auth";
-const googleProvider = new GoogleAuthProvider();
+
 export const AuthContext = createContext();
+
 const auth = getAuth(app);
+const googleProvider = new GoogleAuthProvider();
 const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);
   const [loading, setLoading] = useState(true);
   console.log(user, loading);
-  
-//   signUP
+
+  //   signUP
   const createUser = (email, password) => {
     setLoading(true);
     return createUserWithEmailAndPassword(auth, email, password);
   };
 
-// logout
+  // logout
   const logOut = () => {
     return signOut(auth);
   };
-// signIn
+  // signIn
   const logIn = (email, password) => {
-    setLoading(true)
+    setLoading(true);
     return signInWithEmailAndPassword(auth, email, password);
   };
-//   update user
-const updateUser =(updatedData)=>{
-    return updateProfile(auth.currentUser,updatedData);
-}
-// googe sign in
-const googleSignIn=()=>{
-  setLoading(true);
-  return signInWithPopup(auth, googleProvider)
-  
-}
+  //   update user
+  const updateUser = (updatedData) => {
+    return updateProfile(auth.currentUser, updatedData);
+  };
+  // googe sign in
+  const googleSignIn = () => {
+    setLoading(true);
+    return signInWithPopup(auth, googleProvider);
+  };
+  // password reset
+  const passwordReset = (email) => {
+    return sendPasswordResetEmail(auth,email);
+  };
 
-// observer
+  // observer
   useEffect(() => {
     const unsubscribe = onAuthStateChanged(auth, (currentUser) => {
       setUser(currentUser);
@@ -64,7 +70,8 @@ const googleSignIn=()=>{
     loading,
     setLoading,
     updateUser,
-    googleSignIn
+    googleSignIn,
+    passwordReset
   };
   return <AuthContext value={authData}>{children}</AuthContext>;
 };

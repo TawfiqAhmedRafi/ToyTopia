@@ -5,10 +5,12 @@ import { Link, useNavigate } from "react-router";
 import { FcGoogle } from "react-icons/fc";
 import { AuthContext } from "../Provider/AuthProvider";
 import { toast } from "react-toastify";
+import { FaEye, FaEyeSlash } from "react-icons/fa";
 
 const Register = () => {
   const { createUser, setUser, updateUser , googleSignIn } = use(AuthContext);
   const [passwordError, setPasswordError] = useState("");
+  const [showPassword, setShowPassword] = useState(false);
   const navigate = useNavigate();
   const handleSubmit = (e) => {
     e.preventDefault();
@@ -110,13 +112,22 @@ const Register = () => {
                   />
                   {/* pass */}
                   <label className="label">Password</label>
-                  <input
+                  <div className="relative">
+                     <input
                     name="password"
-                    type="password"
+                    type={showPassword? 'text':'password'}
                     className="input"
                     placeholder="Password"
                     required
                   />
+                  <button onClick={()=>setShowPassword(!showPassword)}
+                   type="button" className="absolute right-3 top-1/2 -translate-y-1/2 text-gray-500 hover:text-primary focus:outline-none">
+                    {showPassword?<FaEye></FaEye>:<FaEyeSlash></FaEyeSlash>}
+                    
+                    </button>
+
+                  </div>
+                 
                   {passwordError && (
                     <p className="text-accent text-sm mt-1">{passwordError}</p>
                   )}

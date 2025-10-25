@@ -7,9 +7,9 @@ import { Link } from "react-router";
 const ErrorPage = () => {
   return (
     <div className="flex flex-col min-h-screen">
-      <header>
+      {/* <header>
         <Navbar />
-      </header>
+      </header> */}
 
       <main className="flex flex-col items-center justify-center flex-1 text-center px-4 my-5">
         <img
@@ -24,9 +24,9 @@ const ErrorPage = () => {
         </div>
       </main>
 
-      <footer className="px-5 md:px-8">
+      {/* <footer className="px-5 md:px-8">
         <Footer />
-      </footer>
+      </footer> */}
     </div>
   );
 };
