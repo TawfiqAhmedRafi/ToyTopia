@@ -1,0 +1,82 @@
+[
+  {
+    "toyId": 11,
+    "toyName": "LEGO Technic Car",
+    "price": 89.99,
+    "rating": 4.9,
+    "description": "Advanced LEGO Technic set for building a fully functional car model with gears and steering. Promotes engineering and problem-solving skills. Includes detailed instructions and realistic car features. Compatible with other LEGO Technic sets for extended builds. Encourages STEM learning and critical thinking. Ideal for hobbyists and older kids seeking a challenge.",
+    "pictureURL": "https://i.ibb.co/QvHdPDZr/LEGO-Technic-Ferrari-FXX-K-Set-Model-Car-Kit-STEM-Building-Toy-42212.jpg"
+  },
+  {
+    "toyId": 29,
+    "toyName": "Disney Princess Castle",
+    "price": 99.99,
+    "rating": 4.9,
+    "description": "Disney Princess castle with figurines for magical imaginative play. Includes multiple rooms, towers, and accessories. Encourages storytelling and role-playing. Safe and durable for long-lasting fun. Perfect for solo play or with friends. Sparks creativity and imaginative adventures in a fairytale setting.",
+    "pictureURL": "https://i.ibb.co.com/GvM0Pfwy/41055-Cinderella-s-Romantic-Castle.jpg"
+  },
+  {
+    "toyId": 5,
+    "toyName": "Barbie Dreamhouse",
+    "price": 149.99,
+    "rating": 4.8,
+    "description": "A luxurious Barbie Dreamhouse with multiple rooms and accessories for hours of imaginative play. Includes furniture, dolls, and decorative accessories to inspire storytelling. Promotes social and role-playing skills. Designed with vibrant colors and durable materials for long-lasting fun. Great for collaborative play with friends or solo adventures. Can be combined with other Barbie sets for bigger imaginative scenarios.",
+    "pictureURL": "https://i.ibb.co.com/nsKg598h/Barbie-Dreamhouse-Adventures-Series.jpg"
+  },
+  {
+    "toyId": 13,
+    "toyName": "Melissa & Doug Wooden Puzzles",
+    "price": 14.99,
+    "rating": 4.8,
+    "description": "High-quality wooden puzzles that improve problem-solving skills and hand-eye coordination. Made with durable, child-safe materials. Encourages spatial reasoning and cognitive development. Perfect for independent play or guided learning. Promotes patience and focus while having fun. Suitable for a wide range of ages and skill levels.",
+    "pictureURL": "https://i.ibb.co/kg396tVr/Melissa-And-Doug-Wooden-Farm-Play-Set-And-Separate-Puzzle.jpg"
+  },
+  {
+    "toyId": 20,
+    "toyName": "LEGO Friends Heartlake City",
+    "price": 69.99,
+    "rating": 4.8,
+    "description": "LEGO Friends set for building Heartlake City and enjoying creative adventures with friends. Includes mini-doll figures, buildings, and accessories. Encourages storytelling, teamwork, and imaginative play. Helps develop fine motor skills and spatial awareness. Compatible with other LEGO sets for expanded play. Perfect for solo or group creativity.",
+    "pictureURL": "https://i.ibb.co.com/9JVcnbT/LEGO-Friends-Heartlake-City-Airport-and-Airplane-Building-Kit.jpg"
+  },
+  {
+    "toyId": 24,
+    "toyName": "Ravensburger Puzzle 1000 pcs",
+    "price": 19.99,
+    "rating": 4.8,
+    "description": "Challenging 1000-piece puzzle to stimulate the mind and enhance problem-solving skills. Features high-quality printed pieces for easy assembly. Encourages patience, focus, and spatial reasoning. Perfect for solo or group puzzle sessions. Durable and long-lasting for repeated enjoyment. Suitable for children and adults alike.",
+    "pictureURL": "https://i.ibb.co.com/TBCZtwp1/Ravenburger-Games-Ravensburger-Library-1000-Piece-Puzzle-Buy-1-Get-1-Half-Price-Color-Brown-Cream-Si.jpg"
+  },
+  {
+    "toyId": 27,
+    "toyName": "Magformers Magnetic Tiles",
+    "price": 69.99,
+    "rating": 4.8,
+    "description": "Magnetic tiles that allow kids to build 3D structures and explore STEM concepts. Encourages creativity, problem-solving, and spatial awareness. Durable and safe magnetic pieces for repeated play. Great for collaborative building and group learning. Compatible with other Magformers sets for expanded creativity. Inspires engineering skills and imagination.",
+    "pictureURL": "https://i.ibb.co.com/XfZTQptL/171466a4-bb91-4602-8e9f-22e082fbf74d.jpg"
+  },
+  {
+    "toyId": 30,
+    "toyName": "Osmo Genius Starter Kit",
+    "price": 99.99,
+    "rating": 4.8,
+    "description": "Interactive learning system for kids combining physical play pieces with digital gameplay. Encourages problem-solving, creativity, and critical thinking. Includes multiple educational games for math, spelling, and logic. Promotes hands-on learning and engagement. Durable and kid-friendly design for long-lasting use. Ideal for early learners and STEM exploration.",
+    "pictureURL": "https://i.ibb.co/NngDDvtL/Osmo-Toys-Osmo-Little-Genius-Starter-Kit-For-Fire-Tablet-Early-Math-Adventure-New-Color-White-Size-O.jpg"
+  },
+  {
+    "toyId": 35,
+    "toyName": "Creative Clay Set",
+    "price": 29.99,
+    "rating": 4.8,
+    "description": "Clay modeling set for fun and learning. Includes multiple colors for imaginative creations. Encourages fine motor skills and creativity. Perfect for solo or collaborative play. Safe, non-toxic, and durable for repeated use. Inspires problem-solving and artistic expression in kids.",
+    "pictureURL": "https://i.ibb.co.com/Hf5GM0hB/Play-Doh-Little-Chef-Starter-Set.jpg"
+  },
+  {
+    "toyId": 40,
+    "toyName": "Disney Princess Doll",
+    "price": 49.99,
+    "rating": 4.8,
+    "description": "Disney princess dolls with beautiful outfits and accessories. Encourages imaginative play and storytelling. Helps develop fine motor skills and social interaction. Durable and safe for repeated use. Perfect for solo play or with friends. Includes characters from popular Disney movies.",
+    "pictureURL": "https://i.ibb.co.com/GvM0Pfwy/41055-Cinderella-s-Romantic-Castle.jpg"
+  }
+]

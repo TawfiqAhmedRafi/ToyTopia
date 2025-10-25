@@ -91,7 +91,11 @@ const Login = () => {
                     </button>
                   </div>
                   <div>
-                    <Link to="/auth/forgetpass" state={{ email }}>
+                    <Link
+                      to="/auth/forgetpass"
+                      className="hover:underline hover:text-warning"
+                      state={{ email }}
+                    >
                       Forgot password?
                     </Link>
                   </div>

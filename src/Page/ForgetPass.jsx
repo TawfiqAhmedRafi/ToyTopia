@@ -2,7 +2,7 @@ import React, { use, useState } from "react";
 import Navbar from "../Components/Navbar";
 import { AuthContext } from "../Provider/AuthProvider";
 import Footer from "../Components/Footer";
-import { useLocation } from "react-router";
+import { Link, useLocation } from "react-router";
 import { toast } from "react-toastify";
 
 const ForgetPass = () => {
@@ -11,6 +11,7 @@ const ForgetPass = () => {
   const passedEmail = location.state?.email || "";
   const [email, setEmail] = useState(passedEmail);
   const [loading, setLoading] = useState(false);
+  const [success, setSuccess] = useState(false);
 
   const handleReset = (e) => {
     e.preventDefault();
@@ -20,6 +21,7 @@ const ForgetPass = () => {
     passwordReset(email)
       .then(() => {
         toast.success("Password reset email sent! ");
+        setSuccess(true)
         
        
       })
@@ -66,6 +68,12 @@ const ForgetPass = () => {
                   >
                     {loading ? "Sending..." : "Reset Password"}
                   </button>
+                  {success && (
+  <Link to="/auth/login" className="btn btn-primary mt-2 w-full text-center">
+    Back to Login Page
+  </Link>
+)}
+                
                 </fieldset>
               </form>
             </div>

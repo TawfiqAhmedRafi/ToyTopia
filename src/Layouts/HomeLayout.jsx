@@ -4,6 +4,9 @@ import Banner from '../Components/Banner';
 import Footer from '../Components/Footer';
 import LeftAside from '../Components/HomeLayout/LeftAside';
 import { Outlet } from 'react-router';
+import SliderMain from '../Components/SliderMain';
+
+
 
 
 
@@ -16,7 +19,9 @@ const HomeLayout = () => {
                 <Navbar></Navbar>
                 
                
-                <Banner></Banner>
+                
+                <SliderMain></SliderMain>
+                
             </header>
           <main className='grid grid-cols-1 md:grid-cols-9 gap-5 px-5 md:px-8 my-10'>
             <section className="left md:col-span-2 md:sticky md:top-0 md:h-fit">
