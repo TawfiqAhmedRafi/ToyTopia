@@ -4,10 +4,11 @@ import Footer from "../Components/Footer";
 import { Link, useLocation, useNavigate } from "react-router";
 import { FcGoogle } from "react-icons/fc";
 import { AuthContext } from "../Provider/AuthProvider";
+import { toast } from "react-toastify";
 
 const Login = () => {
     const [error , setError] = useState("")
-    const {logIn} = use(AuthContext)
+    const {logIn , googleSignIn} = use(AuthContext)
     const location = useLocation();
     const navigate = useNavigate();
   const handleLogIn = (e) => {
@@ -24,6 +25,18 @@ const Login = () => {
         setError(errorMessage)
     })
   };
+  const handleGoogle=()=>{
+    googleSignIn()
+    .then((result)=>{
+      const user= result.user ;
+      console.log(user);
+      toast.success("Google sign-in successful!");
+      navigate(`${location.state? location.state :"/"}`)
+    }).catch((error)=>{
+       const errorMessage = error.message
+        setError(errorMessage)
+    })
+  }
   return (
     <div className="bg-base-100 min-h-screen">
       <header>
@@ -62,7 +75,7 @@ const Login = () => {
                   {error && <p className="text-red-600 ">{error}</p>}
                   <button className="btn btn-primary mt-4">Login</button>
                 </fieldset>
-                <button type="submit" className="btn btn-secondary btn-outline w-full ">
+                <button onClick={handleGoogle} className="btn btn-secondary btn-outline w-full ">
                   <FcGoogle size={24} /> Login with Google
                 </button>
                 <p>

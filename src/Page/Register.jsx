@@ -7,7 +7,7 @@ import { AuthContext } from "../Provider/AuthProvider";
 import { toast } from "react-toastify";
 
 const Register = () => {
-  const { createUser, setUser, updateUser } = use(AuthContext);
+  const { createUser, setUser, updateUser , googleSignIn } = use(AuthContext);
   const [passwordError, setPasswordError] = useState("");
   const navigate = useNavigate();
   const handleSubmit = (e) => {
@@ -52,6 +52,20 @@ const Register = () => {
         toast(errorMessage);
       });
   };
+  const handleGoogle=()=>{
+    return googleSignIn()
+    .then((res)=>{
+      const user = res.user;
+      console.log(user);
+      setUser(user);
+       toast.success("Google sign-up successful!");
+      navigate("/");
+    })
+     .catch((error) => {
+        const errorMessage = error.message;
+        toast(errorMessage);
+      });
+  }
   return (
     <div>
       <header>
@@ -112,7 +126,7 @@ const Register = () => {
                   </button>
                 </fieldset>
 
-                <button className="btn btn-secondary btn-outline w-full ">
+                <button type="button" onClick={handleGoogle} className="btn btn-secondary btn-outline w-full ">
                   <FcGoogle size={24} /> Sign Up with Google
                 </button>
                 <p>

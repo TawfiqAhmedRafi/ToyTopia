@@ -3,17 +3,21 @@ import { app } from "../Firebase/firebase.config";
 import {
   createUserWithEmailAndPassword,
   getAuth,
+  GoogleAuthProvider,
   onAuthStateChanged,
   signInWithEmailAndPassword,
+  signInWithPopup,
   signOut,
   updateProfile,
 } from "firebase/auth";
+const googleProvider = new GoogleAuthProvider();
 export const AuthContext = createContext();
 const auth = getAuth(app);
 const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(null);
   const [loading, setLoading] = useState(true);
   console.log(user, loading);
+  
 //   signUP
   const createUser = (email, password) => {
     setLoading(true);
@@ -33,6 +37,13 @@ const AuthProvider = ({ children }) => {
 const updateUser =(updatedData)=>{
     return updateProfile(auth.currentUser,updatedData);
 }
+// googe sign in
+const googleSignIn=()=>{
+  setLoading(true);
+  return signInWithPopup(auth, googleProvider)
+  
+}
+
 // observer
   useEffect(() => {
     const unsubscribe = onAuthStateChanged(auth, (currentUser) => {
@@ -52,7 +63,8 @@ const updateUser =(updatedData)=>{
     logIn,
     loading,
     setLoading,
-    updateUser
+    updateUser,
+    googleSignIn
   };
   return <AuthContext value={authData}>{children}</AuthContext>;
 };
