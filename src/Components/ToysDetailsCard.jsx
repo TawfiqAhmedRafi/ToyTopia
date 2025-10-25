@@ -105,6 +105,13 @@ const ToysDetailsCard = ({ toys }) => {
                   </div>
 
                   <fieldset className="fieldset flex flex-col w-full">
+                    <label className="label">Name</label>
+                    <input
+                      type="text"
+                      className="input w-full"
+                      placeholder="Name"
+                      required
+                    />
                     <label className="label">Email</label>
                     <input
                       type="email"
@@ -112,13 +119,7 @@ const ToysDetailsCard = ({ toys }) => {
                       placeholder="Email"
                       required
                     />
-                    <label className="label">Password</label>
-                    <input
-                      type="password"
-                      className="input w-full"
-                      placeholder="Password"
-                      required
-                    />
+                    
                   </fieldset>
                   <button type="submit" className="btn btn-secondary mt-4 w-full">
                     Submit

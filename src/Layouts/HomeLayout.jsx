@@ -1,6 +1,5 @@
 import React from 'react';
 import Navbar from '../Components/Navbar';
-import Banner from '../Components/Banner';
 import Footer from '../Components/Footer';
 import LeftAside from '../Components/HomeLayout/LeftAside';
 import { Outlet } from 'react-router';

@@ -1,16 +1,39 @@
-# React + Vite
+# ToyTopia - Online Toy Marketplace
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![ToyTopia Logo](/public/logo.png)
 
-Currently, two official plugins are available:
+## Overview
+ToyTopia is a full-stack online marketplace specializing in toys, providing a platform where users can buy, sell, and explore various toys across different categories.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Live Site
+[Visit ToyTopia](https://toytopia.web.app)
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### User Features
+- Email/Password and Google Sign-in Authentication
+- User Profile Management
+- Add, Update, and Delete Toy Listings
+- Responsive Design for All Devices
+- Shopping Cart Functionality
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Core Functionalities
+- Category-based Toy Browsing
+- User Reviews and Ratings
+- Wishlist Management
+
+
+
+
+### Frontend
+- React.js
+- Tailwind CSS
+- DaisyUI
+- Firebase Authentication
+- React Icons
+- React Hot Toast
+
+
+
+
